@@ -23,6 +23,8 @@ It is a command-line program: open a terminal in the folder where you unpacked i
 cargo install --locked --git https://github.com/daiangan/fitszip
 ```
 
+Either way, `fitszip --version` shows whether it works.
+
 ## Use
 
 ```
@@ -48,13 +50,33 @@ for f in *.fits; do fitszip c "$f"; done      # compress
 for f in *.fzip; do fitszip d "$f"; done      # decompress
 ```
 
-Use `*.fit` if your files end that way. Before deleting any original, `fitszip v` on the compressed files is a good idea.
+Use `*.fit` if your files end that way. Before deleting any original, check the compressed files. In macOS and Linux:
+
+```sh
+fitszip v *.fzip
+```
+
+In Windows PowerShell:
+
+```powershell
+fitszip v (Get-ChildItem *.fzip).FullName
+```
 
 **Without fitszip.** [docs/reference_decoder.py](docs/reference_decoder.py) decompresses with only Python and NumPy. It is a last resort: a frame of 12 megapixels takes about 3 minutes.
 
 ```
 python reference_decoder.py image.fits.fzip image.fits
 ```
+
+## Common problems
+
+| Message | What to do |
+|---|---|
+| `command not found: fitszip`, or "not recognized" in Windows | After installing with Rust, open a new terminal; in macOS and Linux, `source ~/.cargo/env` also works. With the downloaded program, write `./fitszip` or `.\fitszip` in its folder |
+| `linker 'cc' not found` when installing with Rust | The system's build tools are missing. macOS: `xcode-select --install`. Debian and Ubuntu: `sudo apt install build-essential` |
+| `linker 'link.exe' not found` in Windows | Install the Visual Studio Build Tools with "Desktop development with C++", or use the downloaded program |
+| An error about the version of Rust | `rustup update` |
+| `already exists; give an output name to overwrite it` | fitszip does not overwrite by default. Move the existing file, or give another name: `fitszip d image.fits.fzip copy.fits` |
 
 ## Results
 
