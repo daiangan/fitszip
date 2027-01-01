@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- New licence: fitszip is free for noncommercial use, under the PolyForm Noncommercial License 1.0.0. Commercial use needs a permission from the author. Versions 1.0.0 and 1.1.0 remain under the MIT licence.
+- The reference decoder in Python stays under the MIT licence: anyone, companies included, can always recover their files.
+- The programs, the format and the sizes are those of 1.1.0.
+
 ## 1.1.0
 
 - `fitszip-gui`, a program with a window for Windows: add files or a folder, compress or decompress them, with no terminal. In English and Spanish.

@@ -1,12 +1,12 @@
 [package]
 name = "fitszip"
-version = "1.1.0"
+version = "1.2.0"
 edition = "2021"
 rust-version = "1.88"
 default-run = "fitszip"
 authors = ["Daian Gan"]
 description = "Lossless compressor for FITS files that beats fpack on raw camera frames and processed images"
-license = "MIT"
+license = "PolyForm-Noncommercial-1.0.0"
 repository = "https://github.com/daiangan/fitszip"
 readme = "README.md"
 keywords = ["fits", "astronomy", "compression", "lossless", "astrophotography"]

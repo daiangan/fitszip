@@ -1008,7 +1008,7 @@ checksum = "0d1b9ec354a411fa7d951de8ee54c378126d56a67bb89840242de8472ee9322c"
 
 [[package]]
 name = "fitszip"
-version = "1.1.0"
+version = "1.2.0"
 dependencies = [
  "eframe",
  "flate2",

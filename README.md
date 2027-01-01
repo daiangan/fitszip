@@ -4,6 +4,8 @@ Lossless compressor for FITS files, written in Rust. It gives back exactly the o
 
 It works with files from any camera or telescope: raw frames, calibration frames, stacks, edited images, spectra, cubes and multi-extension files, with 8, 16, 32 and 64-bit integers and 32 and 64-bit floating-point numbers.
 
+It is free for personal use, research and other noncommercial purposes. See the [licence](#licence).
+
 ## Install
 
 **Ready-made program.** Download the file for your system from the [latest release](https://github.com/daiangan/fitszip/releases/latest) and unpack it. Nothing else is needed. In Windows it holds two programs: `fitszip-gui.exe`, with a window, and `fitszip.exe`, for the command line. In macOS and Linux, only the latter.
@@ -116,7 +118,7 @@ The measurements, including the failed experiments, are in [docs/LOG.md](docs/LO
 
 ```toml
 [dependencies]
-fitszip = { git = "https://github.com/daiangan/fitszip", tag = "v1.1.0" }
+fitszip = { git = "https://github.com/daiangan/fitszip", tag = "v1.2.0" }
 ```
 
 ```rust
@@ -148,4 +150,11 @@ Most of a raw frame is noise, and noise cannot be compressed. That limit is clos
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). The downloads include the licences of the libraries they contain, in `THIRD_PARTY_LICENSES.txt`.
+fitszip is free for noncommercial use: personal use, research, teaching, and use by charities, public research organizations and governments, among others. The terms are those of the [PolyForm Noncommercial License 1.0.0](LICENSE), which is what counts; this is only a summary.
+
+- **Commercial use**, such as including fitszip in a product that is sold, needs a separate permission. Write to the author, whose address is on the first page of [the paper](paper/fitszip.pdf).
+- **The reference decoder**, [docs/reference_decoder.py](docs/reference_decoder.py), is under the MIT licence, so anyone, companies included, can always recover their files.
+- **The paper**, in `paper/`, is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Versions 1.0.0 and 1.1.0 were released under the MIT licence, and remain so.
+
+The downloads include the licences of the libraries they contain, in `THIRD_PARTY_LICENSES.txt`.
