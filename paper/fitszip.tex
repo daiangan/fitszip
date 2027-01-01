@@ -3,11 +3,14 @@
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern,microtype,amsmath,booktabs,graphicx,pgfplots}
 \usepackage[margin=2.5cm]{geometry}
+\usepackage[skip=6pt]{caption}
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage[hidelinks]{hyperref}
 \pgfplotsset{compat=1.16}
 \input{generated/numbers}
 \newcommand{\code}[1]{\texttt{#1}}
+% \input breaks the rules of booktabs inside a table; the primitive does not
+\makeatletter\newcommand{\rows}[1]{\@@input generated/#1.tex }\makeatother
 \title{fitszip: lossless compression of FITS images\\from any camera}
 \author{Daian Gan}
 \date{January 2027}
@@ -15,7 +18,7 @@
 \maketitle
 
 \begin{abstract}
-FITS images are usually archived with \code{fpack}, whose coders date from the 1970s to the 1990s. We present fitszip, an open lossless compressor for whole FITS files with integer or floating-point images of any size and dimension. It undoes, exactly, the ways in which cameras and software waste bits (common factors with a few exceptions, codes that never occur, integers stored as floats, blank areas), separates Bayer mosaics detected from the data, predicts each pixel with a linear filter fitted to the image by an approximate $L_1$ criterion, and codes the residuals with context-dependent binary arithmetic coding. On \NFiles{} public files from many instruments it needs \FastAll\,\% less space than the best lossless \code{fpack} mode of each file, and \MaxAll\,\% less at its slower level. On the last sample, chosen before any measurement and run with frozen code, the figures are \FastFrozen\,\% and \MaxFrozen\,\%. On synthetic images of known entropy the slower level stays within 0.5 to 1.0\,\% of the limit. We also report an ablation, the ideas that failed, and the limits of the comparison. Code, format specification, an independent decoder and all measurements are public.
+FITS images are usually archived with \code{fpack}, whose coders date from the 1970s to the 1990s. We present fitszip, an open lossless compressor for whole FITS files with integer or floating-point images of any size and dimension. It undoes, exactly, the ways in which cameras and software waste bits (common factors with a few exceptions, codes that never occur, integers stored as floats, blank areas), separates Bayer mosaics detected from the data, predicts each pixel with a linear filter fitted to the image by an approximate $L_1$ criterion, and codes the residuals with context-dependent binary arithmetic coding. On \NFiles{} public files from many instruments it needs \FastAll\,\% less space than the best lossless \code{fpack} mode of each file, and \MaxAll\,\% less at its slower level. On the last sample, chosen before any measurement and run with frozen code, the figures are \FastFrozen\,\% and \MaxFrozen\,\%. On synthetic images of known entropy the slower level stays within 0.5 to 1.0\,\% of the limit. We also report an ablation, the ideas that failed, and the limits of the comparison. Code, format specification, a second decoder and all measurements are public.
 \end{abstract}
 
 \section{Introduction}
@@ -26,7 +29,7 @@ Noise limits what any lossless method can do. For Gaussian noise of standard dev
 Our contributions are:
 \begin{itemize}
 \item a set of exact, automatically detected transformations for the redundancy that real FITS files contain, decisive in some files and irrelevant in most (Section~\ref{sec:values});
-\item a predictor and two entropy coders for 16-bit data, and one for floating-point data, with decoding that is reproducible bit by bit on different machines (Sections~\ref{sec:predict} and~\ref{sec:code});
+\item a predictor and two entropy coders for 16-bit data, and one for floating-point data, with a decoder designed to give the same bits on any machine (Sections~\ref{sec:predict} and~\ref{sec:code});
 \item measurements against the real \code{fpack} and six other compressors on \NFiles{} public files, with every round trip verified, including one sample fixed in advance and measured with frozen code (Section~\ref{sec:results});
 \item negative results (Section~\ref{sec:failed}).
 \end{itemize}
@@ -69,7 +72,7 @@ Residuals are split into binary decisions: number of bits, leading bits and sign
 \paragraph{Fallback.} Processed images can repeat exact values that no noise model sees. Sixteen pieces of the image are deflated after byte shuffling, and if this looks competitive the whole image is, and the smaller result is kept.
 
 \subsection{Integrity and format}
-Every file stores a CRC-32 and the SHA-256 of the original. The program decompresses its own output and compares it before writing. The format is frozen and described byte by byte; a second decoder, written in Python from the description, reproduces all 70 reference files, written by every release of the program. The decoder in Rust has no unsafe code, and was tested with damaged files and with random mutations behind a valid checksum.
+Every file stores a CRC-32 and the SHA-256 of the original. The program decompresses its own output and compares it before writing. The format is frozen and described byte by byte; a second decoder, written in Python from the description, reproduces all 70 reference files, written by releases 0.1 and 0.3 to 1.0 of the program. The decoder in Rust has no unsafe code, and was tested with damaged files and with random mutations behind a valid checksum.
 
 \section{Results}\label{sec:results}
 \subsection{Data and procedure}
@@ -83,23 +86,23 @@ The reference is \code{fpack} 1.7.0 with CFITSIO 4.8.0. For each file we take th
 \begin{tabular}{lrrrrrrrr}\toprule
 Sample & Files & Original & \code{fpack} & \multicolumn{2}{c}{Total (\%)} & \multicolumn{2}{c}{Median (\%)} & Larger\\
  & & (MB) & (MB) & fast & max & fast & max & \\\midrule
-\input{generated/samples}\bottomrule\end{tabular}\end{table}
+\rows{samples}\bottomrule\end{tabular}\end{table}
 
 \begin{table}[t]\centering\small
 \caption{The same comparison by type of the first image of the file (final code, all samples).}\label{tab:types}
 \begin{tabular}{lrrrrrrrr}\toprule
 Type & Files & Original & \code{fpack} & \multicolumn{2}{c}{Total (\%)} & \multicolumn{2}{c}{Median (\%)} & Larger\\
  & & (MB) & (MB) & fast & max & fast & max & \\\midrule
-\input{generated/types}\bottomrule\end{tabular}\end{table}
+\rows{types}\bottomrule\end{tabular}\end{table}
 
 \begin{figure}[t]\centering
 \begin{tikzpicture}\begin{axis}[width=0.5\textwidth,height=6cm,title={Integer images},xlabel={File, sorted by gain},ylabel={Size against best \code{fpack} (\%)},ymin=-90,ymax=10,grid=major,legend pos=south east,legend style={font=\footnotesize}]
-\addplot[only marks,mark=*,mark size=1.1pt] coordinates {\input{generated/plot_ints_fast}};
-\addplot[only marks,mark=o,mark size=1.4pt] coordinates {\input{generated/plot_ints_max}};
+\addplot[only marks,mark=*,mark size=1.1pt] table {generated/plot_ints_fast.dat};
+\addplot[only marks,mark=o,mark size=1.4pt] table {generated/plot_ints_max.dat};
 \legend{fast,max}\end{axis}\end{tikzpicture}\hfill
 \begin{tikzpicture}\begin{axis}[width=0.5\textwidth,height=6cm,title={Floating-point images},xlabel={File, sorted by gain},ymin=-90,ymax=10,grid=major]
-\addplot[only marks,mark=*,mark size=1.1pt] coordinates {\input{generated/plot_floats_fast}};
-\addplot[only marks,mark=o,mark size=1.4pt] coordinates {\input{generated/plot_floats_max}};
+\addplot[only marks,mark=*,mark size=1.1pt] table {generated/plot_floats_fast.dat};
+\addplot[only marks,mark=o,mark size=1.4pt] table {generated/plot_floats_max.dat};
 \end{axis}\end{tikzpicture}
 \caption{Gain of every file. Zero is the best lossless mode of \code{fpack} for that file.}\label{fig:files}\end{figure}
 
@@ -110,7 +113,7 @@ The choice of reference matters. Among integer images, Hcompress with the whole 
 \begin{table}[t]\centering\small
 \caption{Modes of \code{fpack}: files for which each gave a bit-exact copy, and files for which it was the smallest.}\label{tab:modes}
 \begin{tabular}{lrr}\toprule Mode & Valid & Best\\\midrule
-\input{generated/modes}\bottomrule\end{tabular}\end{table}
+\rows{modes}\bottomrule\end{tabular}\end{table}
 
 \subsection{Comparison with other compressors}
 Table~\ref{tab:others} compares six compressors on the same files. The general ones receive the image with its bytes shuffled, except bzip2, which receives it as it is. JPEG-LS and JPEG~XL receive 8 and 16-bit images, plane by plane, without separating mosaics or removing common factors.
@@ -119,7 +122,7 @@ Table~\ref{tab:others} compares six compressors on the same files. The general o
 \caption{Other lossless compressors on the files that each can handle. The second column compares them with the best mode of \code{fpack}, the next two compare fitszip with them, and the last counts the files for which fitszip is larger (fast~/~max).}\label{tab:others}
 \begin{tabular}{lrrrrr}\toprule
 Compressor & Files & vs.\ \code{fpack} (\%) & fast vs.\ it (\%) & max vs.\ it (\%) & Larger\\\midrule
-\input{generated/others}\bottomrule\end{tabular}\end{table}
+\rows{others}\bottomrule\end{tabular}\end{table}
 
 fitszip has the smallest total against each of them, but not the smallest file every time. If the best of the six could be chosen for every file, the fast level would still be \SixFast\,\% smaller in total and the slow one \SixMax\,\%, but the fast level would be larger on \SixLossFast{} of the \NFiles{} files and the slow one on \SixLossMax, by more than 5\,\% on \SixLossBigFast{} and \SixLossBigMax{} of them. The worst cases are two scans of photographic plates of the Digitized Sky Survey, where pcodec needs about half the space of fitszip. Close pixels there tend to differ by multiples of a local step, probably a trace of the lossy compression with which the survey was distributed. The others are mostly processed images and maps, where exact repetition helps dictionary and block-sorting methods, and deflate is a weak fallback.
 
@@ -131,7 +134,7 @@ Real images have no known entropy, so we built four of $2048\times2048$ pixels: 
 \caption{Change in total size when one part of the fast level is switched off, number of files that grow and shrink by more than 0.1\,\%, and change of the worst file. 102 files; the decoder is the same.}\label{tab:ablation}
 \begin{tabular}{lrrrr}\toprule
 Variant & Total (\%) & Grow & Shrink & Worst (\%)\\\midrule
-\input{generated/ablation}\bottomrule\end{tabular}\end{table}
+\rows{ablation}\bottomrule\end{tabular}\end{table}
 
 Table~\ref{tab:ablation} shows two kinds of parts. Prediction helps almost everywhere: replacing the fitted filter by the mean of two neighbours costs 5.6\,\% in total, and fitting it by plain least squares costs 1\,\%, and makes 68 files larger. The steps of Section~\ref{sec:values} act on few files, but are decisive there: without the common factor three files grow by 15 to 19\,\%, without the removal of unused codes two grow by 30\,\%, without the table of values one is four times as large, and without the deflate fallback one is 2.5 times as large. Averages over a sample therefore say little about them: their worth depends on how often such files occur, and one camera produces thousands of equal kind.
 
@@ -142,7 +145,7 @@ Two results go against our expectations. The tolerance to exceptions in the comm
 \caption{Time for one raw frame of 20.2 megapixels (ASI183MM, 16 bits, 40.4\,MB) on a computer with four logical processors. Best of three runs, except for zstd~19, xz, bzip2 and JPEG~XL, which were run once. \code{fpack} includes start-up and disk access and uses one thread; fitszip uses all threads; the others work in memory.}\label{tab:speed}
 \begin{tabular}{lrrrr}\toprule
 Program & MB & \% & Compress (s) & Decompress (s)\\\midrule
-\input{generated/speed}\bottomrule\end{tabular}\end{table}
+\rows{speed}\bottomrule\end{tabular}\end{table}
 
 fitszip is slower than \code{fpack} (Table~\ref{tab:speed}), by a factor of 1.5 to 7 in compression and of up to 3 in decompression at the fast level, and it needs four threads for that. Against other compressors of similar strength it is faster at compressing, and slower than most at decompressing.
 
@@ -163,6 +166,7 @@ These figures are ideal code lengths on parts of a few images, except the first,
 \item Totals depend on the selection of files. Samples~1 and~2 were used to design the program, and only the frozen result of sample~3 is free from that bias; it has \NFrozen{} files.
 \item The byte-exact criterion is stricter than many users need. Some files excluded from the comparison differ only in the representation of NaN or of negative zero.
 \item Tables are only deflated.
+\item All measurements were made on one x86-64 computer with Windows. The format is designed to decode identically elsewhere, but we have not yet verified it on other architectures.
 \end{itemize}
 
 \section{Conclusion}

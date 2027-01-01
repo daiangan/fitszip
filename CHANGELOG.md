@@ -4,7 +4,7 @@
 
 First public release, under a new name: releases 0.1 to 0.7 were called fitsq. Output is the same as that of 0.7, byte for byte.
 
-- The format is frozen and documented, with an independent decoder.
+- The format is frozen and documented, with a second decoder written from the description.
 - New library interface: `compress`, `decompress`, `decompress_limited`, `info`, `Level` and `Error`.
 - Damaged or malicious files always give an error, and never use more memory than the original needs.
 - The command line picks output names (`.fzip`) and does not overwrite files unless told to.

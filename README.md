@@ -50,7 +50,7 @@ let file = fitszip::decompress(&packed)?;
 
 ## Format
 
-The format is frozen since version 1.0 and described byte by byte in [docs/FORMAT.md](docs/FORMAT.md). A second decoder, [docs/reference_decoder.py](docs/reference_decoder.py), was written from that description alone and is tested against the files of every release. New versions will read all files of the earlier ones.
+The format is frozen since version 1.0 and described byte by byte in [docs/FORMAT.md](docs/FORMAT.md). A second decoder, [docs/reference_decoder.py](docs/reference_decoder.py), was written from that description alone and is tested against files written by releases 0.1 and 0.3 to 1.0. New versions will read all files of the earlier ones.
 
 ## How it works
 
@@ -63,7 +63,7 @@ Most of a raw frame is noise, and noise cannot be compressed. That limit is clos
 
 ## Tests
 
-`cargo test --release` covers every data type, damaged and hostile input, and files written by all earlier releases. `python tests/golden/check_reference.py` runs the second decoder.
+`cargo test --release` covers every data type, damaged and hostile input, and files written by earlier releases. `python tests/golden/check_reference.py` runs the second decoder.
 
 ## Licence
 

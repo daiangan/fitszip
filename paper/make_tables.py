@@ -2,7 +2,7 @@
 import json, os, re, statistics as st
 D = os.path.dirname(os.path.abspath(__file__)); RES = os.path.join(D, "..", "experiments", "fits", "results"); OUT = os.path.join(D, "generated")
 load = lambda n: json.load(open(os.path.join(RES, n), encoding="utf-8"))
-def put(n, s): open(os.path.join(OUT, n + ".tex"), "w", encoding="utf-8", newline="\n").write(s)
+def put(n, s, ext=".tex"): open(os.path.join(OUT, n + ext), "w", encoding="utf-8", newline="\n").write(s)
 B = lambda r: r["fpack"][r["best"]]
 S = {s: [r for r in load(f) if r["fpack"] and r["fast"] and r["max"] and r["kind"] != "?"] for s, f in (("1", "public_v07.json"), ("2", "holdout_v07.json"), ("3f", "holdout2_v07_frozen.json"), ("3", "holdout2_v07.json"))}
 for s, l in S.items():
@@ -48,7 +48,7 @@ if os.path.exists(os.path.join(RES, "ablation.json")):
 # one point per file, sorted by gain
 for n, k in (("ints", lambda r: int(bp(r)) > 0), ("floats", lambda r: int(bp(r)) < 0)):
     l = sorted((r for r in A if k(r)), key=lambda r: r["fast"] / B(r))
-    for m in ("fast", "max"): put(f"plot_{n}_{m}", "".join(f"({i+1},{100*(r[m]/B(r)-1):.2f})" for i, r in enumerate(l)))
+    for m in ("fast", "max"): put(f"plot_{n}_{m}", "".join(f"{i+1} {100*(r[m]/B(r)-1):.2f}\n" for i, r in enumerate(l)), ".dat")
 f3, a = S["3f"], A
 M.update(NFiles=len(a), FastAll=num(tot(a, "fast"), tot(a, B)), MaxAll=num(tot(a, "max"), tot(a, B)), FastFrozen=num(tot(f3, "fast"), tot(f3, B)), MaxFrozen=num(tot(f3, "max"), tot(f3, B)), NFrozen=len(f3),
     LossFrozenFast=sum(r["fast"] > B(r) for r in f3), LossFrozenMax=sum(r["max"] > B(r) for r in f3), LossFast=sum(r["fast"] > B(r) for r in a), LossMax=sum(r["max"] > B(r) for r in a),
