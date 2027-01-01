@@ -1,0 +1,44 @@
+2mass_j.fits              16 2D                  mode 4   1.0MB fpack  59.5% ricew  fast  52.6%  -11.6%  max  50.7%  -14.7%
+alfosc_bias.fits          -32 2D                 mode 4  18.1MB fpack  FAIL        fast  22.1%    n/a  max  22.1%    n/a
+alfosc_flat.fits          -32 2D                 mode 4  18.1MB fpack  FAIL        fast  40.2%    n/a  max  40.2%    n/a
+alfosc_light.fits         32 2D                  mode 4  18.1MB fpack  27.6% hcompw fast  26.6%   -3.5%  max  26.2%   -5.2%
+bw3_tar_0.fits            16 2D                  mode 4   3.6MB fpack  18.2% g2w    fast  13.4%  -26.5%  max  12.4%  -32.0%
+ckoirama_0.fits           16 2D                  mode 4   8.4MB fpack  36.8% hcompw fast  35.2%   -4.3%  max  34.4%   -6.4%
+ckoirama_1.fits           16 2D                  mode 4   8.4MB fpack  36.8% hcompw fast  35.2%   -4.4%  max  34.4%   -6.4%
+ctio09_cal.fits           -32 2D                 mode 4  16.8MB fpack  64.1% g2w    fast  61.6%   -3.9%  max  61.6%   -3.9%
+ddoti_0.fits              16 2D                  mode 4  76.5MB fpack  20.8% hcompw fast  17.1%  -18.0%  max  16.3%  -21.7%
+deldel_0.fits             16 2D                  mode 4  10.1MB fpack  27.9% hcompw fast  25.6%   -8.1%  max  25.0%  -10.2%
+deldel_1.fits             16 2D                  mode 4  10.1MB fpack  27.7% hcompw fast  25.5%   -8.2%  max  24.9%  -10.3%
+dss_float.fits            16 2D                  mode 4   9.0MB fpack  60.2% hcompw fast  58.2%   -3.4%  max  58.2%   -3.4%
+dss_horsehead.fits        16 2D                  mode 4   1.7MB fpack  68.4% g2w    fast  62.4%   -8.7%  max  61.4%  -10.2%
+euve.fits                 16 2D                  mode 4   4.3MB fpack  14.3% ricew  fast   9.2%  -36.0%  max   8.2%  -42.5%
+hst_acs_raw.fits          16 2D                  mode 4  34.3MB fpack  48.7% ricew  fast  43.4%  -10.8%  max  42.3%  -13.0%
+hst_nicmos.fits           -32 2D; 16 2D          mode 4   1.2MB fpack  45.0% g2w    fast  38.5%  -14.3%  max  38.5%  -14.4%
+hst_wfpc2.fits            -32 3D                 mode 4   0.7MB fpack  86.0% g2w    fast  77.8%   -9.6%  max  77.8%   -9.6%
+jwst_nircam_uncal.fits    16 4D                  mode 4  25.2MB fpack  73.1% hcompw fast  45.4%  -37.9%  max  45.4%  -37.9%
+keck_lris.fits            16 2D                  mode 4   9.2MB fpack  56.5% ricew  fast  52.3%   -7.5%  max  51.7%   -8.6%
+leg_int_0.fits            16 3D                  mode 4  18.1MB fpack  41.5% hcompw fast  39.6%   -4.4%  max  39.1%   -5.6%
+leg_int_1.fits            16 3D                  mode 4  18.1MB fpack  36.2% hcompw fast  34.8%   -3.9%  max  33.5%   -7.4%
+leg_jkt_0.fits            16 3D                  mode 4   2.5MB fpack  34.4% hcompw fast  31.4%   -8.7%  max  30.7%  -10.7%
+leg_jkt_1.fits            16 3D                  mode 4   9.2MB fpack  35.0% hcompw fast  33.2%   -5.2%  max  32.4%   -7.3%
+leg_lco_0.fits            16 3D                  mode 4  13.3MB fpack  37.3% hcompw fast  35.5%   -4.9%  max  34.5%   -7.5%
+leg_lco_1.fits            16 3D                  mode 4  13.3MB fpack  36.0% hcompw fast  33.7%   -6.3%  max  33.1%   -8.2%
+leg_tjo_0.fits            16 3D                  mode 4  33.6MB fpack  35.5% hcompw fast  34.2%   -3.6%  max  33.3%   -6.3%
+leg_tjo_1.fits            16 3D                  mode 4  33.6MB fpack  35.4% hcompw fast  34.3%   -3.2%  max  33.2%   -6.2%
+leg_wht_0.fits            16 3D                  mode 4   2.5MB fpack  29.5% hcompw fast  28.1%   -4.6%  max  26.6%   -9.6%
+leg_wht_1.fits            16 3D                  mode 4  10.7MB fpack  48.4% ricew  fast  44.8%   -7.6%  max  44.1%   -8.9%
+m105_rgb.fits             -32 3D                 mode 4  12.6MB fpack  47.4% g2w    fast  44.2%   -6.6%  max  44.2%   -6.6%
+msum_ccd_0.fits           16 2D                  mode 4  33.7MB fpack  34.4% hcompw fast  32.7%   -4.9%  max  32.0%   -6.9%
+msum_ccd_1.fits           16 2D                  mode 4  33.7MB fpack  37.7% hcompw fast  35.6%   -5.7%  max  34.7%   -8.0%
+msum_ccd_2.fits           16 2D                  mode 4  33.7MB fpack  62.4% hcompw fast  61.4%   -1.6%  max  60.9%   -2.4%
+panoptes_dslr.fits        16 2D                  mode 4  23.4MB fpack  56.2% hcompw fast  48.4%  -13.8%  max  47.8%  -14.9%
+sbig_m13.fits             16 2D                  mode 4   2.9MB fpack  46.0% hcompw fast  43.4%   -5.6%  max  42.5%   -7.5%
+sbig_m13_stack.fits       -64 2D                 mode 4  11.6MB fpack  15.4% g2w    fast  13.5%  -12.4%  max  13.2%  -13.9%
+sdss_cube.fits            16 4D                  mode 4  12.8MB fpack  32.1% hcompw fast  30.7%   -4.2%  max  29.3%   -8.8%
+simon_ir_0.fits           32 2D                  mode 4   4.2MB fpack  17.8% hcompw fast  16.2%   -9.2%  max  16.0%  -10.1%
+simon_ir_1.fits           32 2D                  mode 4   4.2MB fpack  17.8% hcompw fast  16.2%   -9.2%  max  16.0%  -10.1%
+spitzer.fits              -32 2D                 mode 4   2.1MB fpack  78.7% g2w    fast  73.1%   -7.2%  max  73.1%   -7.2%
+stellina_imx178_m23.fits  16 2D                  mode 4  12.8MB fpack  64.3% g2w    fast  47.1%  -26.9%  max  46.1%  -28.4%
+stellina_imx178_m82.fits  16 2D                  mode 4  12.8MB fpack  62.9% g2w    fast  45.7%  -27.3%  max  44.7%  -28.9%
+steward_track.fits        16 2D                  mode 4  18.7MB fpack  38.7% hcompw fast  36.9%   -4.4%  max  36.3%   -6.1%
+43 files, 41 comparable, fpack 249.3 MB, fast -10.5% max -12.2%, losses 0 0

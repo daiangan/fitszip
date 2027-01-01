@@ -1,0 +1,1226 @@
+{
+ "public/2mass_j.fits": {
+  "bytes": 1045440,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 596395,
+  "xz 6": 578952,
+  "bzip2 9": 577009,
+  "pcodec 8": 574295,
+  "JPEG-LS": 579167,
+  "JPEG XL e7": 559268
+ },
+ "public/alfosc_light.fits": {
+  "bytes": 18080640,
+  "kinds": [
+   ">i4"
+  ],
+  "zstd 19": 5032080,
+  "xz 6": 5029188,
+  "bzip2 9": 5006401,
+  "pcodec 8": 5064032,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/bw3_tar_0.fits": {
+  "bytes": 3553920,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 500559,
+  "xz 6": 497500,
+  "bzip2 9": 517343,
+  "pcodec 8": 443829,
+  "JPEG-LS": 1380146,
+  "JPEG XL e7": 484446
+ },
+ "public/ckoirama_0.fits": {
+  "bytes": 8395200,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 2914419,
+  "xz 6": 2951696,
+  "bzip2 9": 3058137,
+  "pcodec 8": 2900972,
+  "JPEG-LS": 3058235,
+  "JPEG XL e7": 3142498
+ },
+ "public/ckoirama_1.fits": {
+  "bytes": 8395200,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 2918723,
+  "xz 6": 2950468,
+  "bzip2 9": 3057827,
+  "pcodec 8": 2900116,
+  "JPEG-LS": 3057515,
+  "JPEG XL e7": 3142016
+ },
+ "public/ctio09_cal.fits": {
+  "bytes": 16778880,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 10502617,
+  "xz 6": 10462552,
+  "bzip2 9": 10912190,
+  "pcodec 8": 10388432,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/ddoti_0.fits": {
+  "bytes": 76466880,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 14138232,
+  "xz 6": 14023424,
+  "bzip2 9": 14488254,
+  "pcodec 8": 13618573,
+  "JPEG-LS": 13940020,
+  "JPEG XL e7": 12970276
+ },
+ "public/deldel_0.fits": {
+  "bytes": 10088640,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 2624795,
+  "xz 6": 2669112,
+  "bzip2 9": 2726393,
+  "pcodec 8": 2546193,
+  "JPEG-LS": 2788705,
+  "JPEG XL e7": 2692660
+ },
+ "public/deldel_1.fits": {
+  "bytes": 10088640,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 2738759,
+  "xz 6": 2652336,
+  "bzip2 9": 2711352,
+  "pcodec 8": 2531340,
+  "JPEG-LS": 2773314,
+  "JPEG XL e7": 2678061
+ },
+ "public/dss_float.fits": {
+  "bytes": 8994240,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 4390324,
+  "xz 6": 4290696,
+  "bzip2 9": 3319175,
+  "pcodec 8": 2654247,
+  "JPEG-LS": 6091177,
+  "JPEG XL e7": 3775129
+ },
+ "public/dss_horsehead.fits": {
+  "bytes": 1650240,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 948707,
+  "xz 6": 929524,
+  "bzip2 9": 799812,
+  "pcodec 8": 581676,
+  "JPEG-LS": 1057962,
+  "JPEG XL e7": 771763
+ },
+ "public/euve.fits": {
+  "bytes": 4291200,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 423224,
+  "xz 6": 414772,
+  "bzip2 9": 452469,
+  "pcodec 8": 492357,
+  "JPEG-LS": 478552,
+  "JPEG XL e7": 396139
+ },
+ "public/hst_acs_raw.fits": {
+  "bytes": 34344000,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 16350152,
+  "xz 6": 15257180,
+  "bzip2 9": 15539693,
+  "pcodec 8": 15623807,
+  "JPEG-LS": 15427442,
+  "JPEG XL e7": 15290725
+ },
+ "public/hst_nicmos.fits": {
+  "bytes": 1198080,
+  "kinds": [
+   ">f4",
+   ">i2"
+  ],
+  "zstd 19": 459869,
+  "xz 6": 452428,
+  "bzip2 9": 525569,
+  "pcodec 8": 463192,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/hst_wfpc2.fits": {
+  "bytes": 699840,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 537781,
+  "xz 6": 535236,
+  "bzip2 9": 608876,
+  "pcodec 8": 533470,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/jwst_nircam_uncal.fits": {
+  "bytes": 25220160,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 15335479,
+  "xz 6": 14978936,
+  "bzip2 9": 19334016,
+  "pcodec 8": 18808251,
+  "JPEG-LS": 18509411,
+  "JPEG XL e7": 18383237
+ },
+ "public/keck_lris.fits": {
+  "bytes": 9221760,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 5395599,
+  "xz 6": 5317412,
+  "bzip2 9": 5370148,
+  "pcodec 8": 5418851,
+  "JPEG-LS": 5006932,
+  "JPEG XL e7": 5030393
+ },
+ "public/leg_int_0.fits": {
+  "bytes": 18097920,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 7992824,
+  "xz 6": 7358820,
+  "bzip2 9": 7549860,
+  "pcodec 8": 7594296,
+  "JPEG-LS": 7318088,
+  "JPEG XL e7": 7401646
+ },
+ "public/leg_int_1.fits": {
+  "bytes": 18097920,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 6731570,
+  "xz 6": 6225360,
+  "bzip2 9": 6495651,
+  "pcodec 8": 6705969,
+  "JPEG-LS": 6436667,
+  "JPEG XL e7": 6537140
+ },
+ "public/leg_jkt_0.fits": {
+  "bytes": 2531520,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 1040724,
+  "xz 6": 931896,
+  "bzip2 9": 845946,
+  "pcodec 8": 872063,
+  "JPEG-LS": 834337,
+  "JPEG XL e7": 837800
+ },
+ "public/leg_jkt_1.fits": {
+  "bytes": 9233280,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 3448978,
+  "xz 6": 3102472,
+  "bzip2 9": 3245726,
+  "pcodec 8": 3279915,
+  "JPEG-LS": 3159390,
+  "JPEG XL e7": 3190359
+ },
+ "public/leg_lco_0.fits": {
+  "bytes": 13250880,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 5717793,
+  "xz 6": 5393028,
+  "bzip2 9": 4938498,
+  "pcodec 8": 4882816,
+  "JPEG-LS": 4783193,
+  "JPEG XL e7": 4875847
+ },
+ "public/leg_lco_1.fits": {
+  "bytes": 13250880,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 4562330,
+  "xz 6": 4474228,
+  "bzip2 9": 4712449,
+  "pcodec 8": 4475517,
+  "JPEG-LS": 4682368,
+  "JPEG XL e7": 4727522
+ },
+ "public/leg_tjo_0.fits": {
+  "bytes": 33557760,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 11514950,
+  "xz 6": 11405256,
+  "bzip2 9": 11935417,
+  "pcodec 8": 11493661,
+  "JPEG-LS": 11885970,
+  "JPEG XL e7": 12041784
+ },
+ "public/leg_tjo_1.fits": {
+  "bytes": 33557760,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 11946856,
+  "xz 6": 11417384,
+  "bzip2 9": 11963125,
+  "pcodec 8": 11730264,
+  "JPEG-LS": 11797868,
+  "JPEG XL e7": 11898493
+ },
+ "public/leg_wht_0.fits": {
+  "bytes": 2531520,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 760794,
+  "xz 6": 727812,
+  "bzip2 9": 724967,
+  "pcodec 8": 716703,
+  "JPEG-LS": 728615,
+  "JPEG XL e7": 709415
+ },
+ "public/leg_wht_1.fits": {
+  "bytes": 10748160,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 5402240,
+  "xz 6": 5246036,
+  "bzip2 9": 5151082,
+  "pcodec 8": 5277060,
+  "JPEG-LS": 4973714,
+  "JPEG XL e7": 5030590
+ },
+ "public/m105_rgb.fits": {
+  "bytes": 12594240,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 5808629,
+  "xz 6": 5677200,
+  "bzip2 9": 5784005,
+  "pcodec 8": 5692519,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/msum_ccd_0.fits": {
+  "bytes": 33670080,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 11506278,
+  "xz 6": 11066372,
+  "bzip2 9": 11533720,
+  "pcodec 8": 10946817,
+  "JPEG-LS": 11595195,
+  "JPEG XL e7": 11732916
+ },
+ "public/msum_ccd_1.fits": {
+  "bytes": 33716160,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 12277771,
+  "xz 6": 12033640,
+  "bzip2 9": 12561616,
+  "pcodec 8": 12080724,
+  "JPEG-LS": 12319042,
+  "JPEG XL e7": 12631502
+ },
+ "public/msum_ccd_2.fits": {
+  "bytes": 33670080,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 21629871,
+  "xz 6": 21487108,
+  "bzip2 9": 22232758,
+  "pcodec 8": 21444840,
+  "JPEG-LS": 21077226,
+  "JPEG XL e7": 21494026
+ },
+ "public/panoptes_dslr.fits": {
+  "bytes": 23397120,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 11996492,
+  "xz 6": 12106652,
+  "bzip2 9": 12263420,
+  "pcodec 8": 11877341,
+  "JPEG-LS": 14496039,
+  "JPEG XL e7": 11861155
+ },
+ "public/sbig_m13.fits": {
+  "bytes": 2900160,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 1440483,
+  "xz 6": 1443316,
+  "bzip2 9": 1311490,
+  "pcodec 8": 1238883,
+  "JPEG-LS": 1291996,
+  "JPEG XL e7": 1337648
+ },
+ "public/sbig_m13_stack.fits": {
+  "bytes": 11586240,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 1604134,
+  "xz 6": 1621112,
+  "bzip2 9": 1620986,
+  "pcodec 8": 1544584,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/sdss_cube.fits": {
+  "bytes": 12810240,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 4255404,
+  "xz 6": 3961824,
+  "bzip2 9": 4059064,
+  "pcodec 8": 3926372,
+  "JPEG-LS": 4020336,
+  "JPEG XL e7": 4027194
+ },
+ "public/simon_ir_0.fits": {
+  "bytes": 4204800,
+  "kinds": [
+   ">i4"
+  ],
+  "zstd 19": 807198,
+  "xz 6": 700664,
+  "bzip2 9": 729149,
+  "pcodec 8": 777353,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/simon_ir_1.fits": {
+  "bytes": 4204800,
+  "kinds": [
+   ">i4"
+  ],
+  "zstd 19": 810908,
+  "xz 6": 704136,
+  "bzip2 9": 730379,
+  "pcodec 8": 780558,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/spitzer.fits": {
+  "bytes": 2113920,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 1617403,
+  "xz 6": 1601660,
+  "bzip2 9": 1861663,
+  "pcodec 8": 1580935,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "public/stellina_imx178_m23.fits": {
+  "bytes": 12784320,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 7564951,
+  "xz 6": 7595524,
+  "bzip2 9": 6839876,
+  "pcodec 8": 7638502,
+  "JPEG-LS": 8812169,
+  "JPEG XL e7": 7753293
+ },
+ "public/stellina_imx178_m82.fits": {
+  "bytes": 12784320,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 7419141,
+  "xz 6": 7399496,
+  "bzip2 9": 6625440,
+  "pcodec 8": 7432667,
+  "JPEG-LS": 8701693,
+  "JPEG XL e7": 7574992
+ },
+ "public/steward_track.fits": {
+  "bytes": 18682560,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 7266130,
+  "xz 6": 6917136,
+  "bzip2 9": 7238990,
+  "pcodec 8": 6920865,
+  "JPEG-LS": 7106332,
+  "JPEG XL e7": 7321840
+ },
+ "holdout/allsky_dk.fits": {
+  "bytes": 2548800,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 367641,
+  "xz 6": 351596,
+  "bzip2 9": 235271,
+  "pcodec 8": 335581,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/alma_gmaur.fits": {
+  "bytes": 23048640,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 17932658,
+  "xz 6": 17807100,
+  "bzip2 9": 21822727,
+  "pcodec 8": 17978463,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/cfht_y.fits": {
+  "bytes": 79217280,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 66699106,
+  "xz 6": 66755232,
+  "bzip2 9": 75172456,
+  "pcodec 8": 66035460,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/chiron.fits": {
+  "bytes": 6206400,
+  "kinds": [],
+  "zstd 19": null,
+  "xz 6": null,
+  "bzip2 9": null,
+  "pcodec 8": null,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/dawn_ceres_0.fits": {
+  "bytes": 6482880,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 3611351,
+  "xz 6": 3588292,
+  "bzip2 9": 4010966,
+  "pcodec 8": 3546212,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/dawn_ceres_1.fits": {
+  "bytes": 6482880,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 3623604,
+  "xz 6": 3600912,
+  "bzip2 9": 4003277,
+  "pcodec 8": 3559955,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/dipol2_0.fits": {
+  "bytes": 529920,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 136653,
+  "xz 6": 135580,
+  "bzip2 9": 135608,
+  "pcodec 8": 135817,
+  "JPEG-LS": 400758,
+  "JPEG XL e7": 147480
+ },
+ "holdout/dipol2_1.fits": {
+  "bytes": 529920,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 140931,
+  "xz 6": 128204,
+  "bzip2 9": 132789,
+  "pcodec 8": 123777,
+  "JPEG-LS": 133427,
+  "JPEG XL e7": 124190
+ },
+ "holdout/eshel_0.fits": {
+  "bytes": 16971840,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 7744277,
+  "xz 6": 7528348,
+  "bzip2 9": 7717413,
+  "pcodec 8": 7522818,
+  "JPEG-LS": 7517137,
+  "JPEG XL e7": 7736283
+ },
+ "holdout/eshel_1.fits": {
+  "bytes": 16971840,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 7249423,
+  "xz 6": 7216092,
+  "bzip2 9": 7445605,
+  "pcodec 8": 7265716,
+  "JPEG-LS": 7329595,
+  "JPEG XL e7": 7561301
+ },
+ "holdout/gmos_0.fits": {
+  "bytes": 65957760,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 18497082,
+  "xz 6": 18792948,
+  "bzip2 9": 20898332,
+  "pcodec 8": 19642333,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/gmos_1.fits": {
+  "bytes": 65957760,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 10425728,
+  "xz 6": 9140032,
+  "bzip2 9": 11138965,
+  "pcodec 8": 9493528,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/liciacube_0.fits": {
+  "bytes": 26749440,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 18086311,
+  "xz 6": 17677604,
+  "bzip2 9": 19600852,
+  "pcodec 8": 17555701,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/liciacube_1.fits": {
+  "bytes": 26749440,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 18108731,
+  "xz 6": 17707308,
+  "bzip2 9": 19708851,
+  "pcodec 8": 17568071,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/lsst_height.fits": {
+  "bytes": 9446400,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 5838646,
+  "xz 6": 5702308,
+  "bzip2 9": 7797270,
+  "pcodec 8": 4169472,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/meteor_nl.fits": {
+  "bytes": 6442560,
+  "kinds": [
+   "|u1"
+  ],
+  "zstd 19": 2310004,
+  "xz 6": 2229208,
+  "bzip2 9": 2125390,
+  "pcodec 8": null,
+  "JPEG-LS": 3189409,
+  "JPEG XL e7": 2240111
+ },
+ "holdout/moa_0.fits": {
+  "bytes": 134231040,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 49462820,
+  "xz 6": 49401272,
+  "bzip2 9": 14368996,
+  "pcodec 8": 14813610,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/oukaimeden_0.fits": {
+  "bytes": 52191360,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 19487636,
+  "xz 6": 18683864,
+  "bzip2 9": 19552763,
+  "pcodec 8": 18471086,
+  "JPEG-LS": 19265579,
+  "JPEG XL e7": 19884821
+ },
+ "holdout/oukaimeden_1.fits": {
+  "bytes": 52191360,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 19619638,
+  "xz 6": 18743376,
+  "bzip2 9": 19623228,
+  "pcodec 8": 18548396,
+  "JPEG-LS": 19334614,
+  "JPEG XL e7": 19970044
+ },
+ "holdout/rips_0.fits": {
+  "bytes": 2105280,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 967641,
+  "xz 6": 863684,
+  "bzip2 9": 829550,
+  "pcodec 8": 937695,
+  "JPEG-LS": 774058,
+  "JPEG XL e7": 791112
+ },
+ "holdout/rips_1.fits": {
+  "bytes": 2105280,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 932163,
+  "xz 6": 832172,
+  "bzip2 9": 790898,
+  "pcodec 8": 912824,
+  "JPEG-LS": 765910,
+  "JPEG XL e7": 771541
+ },
+ "holdout/telperion_0.fits": {
+  "bytes": 16801920,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 11035366,
+  "xz 6": 10883204,
+  "bzip2 9": 11558963,
+  "pcodec 8": 10831272,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/telperion_1.fits": {
+  "bytes": 16801920,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 10785319,
+  "xz 6": 10670556,
+  "bzip2 9": 11380733,
+  "pcodec 8": 10697914,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/uves_0.fits": {
+  "bytes": 593280,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 486767,
+  "xz 6": 482832,
+  "bzip2 9": 562468,
+  "pcodec 8": 480276,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/uves_1.fits": {
+  "bytes": 561600,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 465098,
+  "xz 6": 458856,
+  "bzip2 9": 527649,
+  "pcodec 8": 463155,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/vla_m81.fits": {
+  "bytes": 23028480,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 1726070,
+  "xz 6": 1666012,
+  "bzip2 9": 2004921,
+  "pcodec 8": 1820433,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/vlbi.fits": {
+  "bytes": 4311360,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 3039201,
+  "xz 6": 2987504,
+  "bzip2 9": 3982790,
+  "pcodec 8": 2800233,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout/wasp74_0.fits": {
+  "bytes": 40366080,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 8557386,
+  "xz 6": 8634524,
+  "bzip2 9": 8485450,
+  "pcodec 8": 7704387,
+  "JPEG-LS": 18488531,
+  "JPEG XL e7": 8248223
+ },
+ "holdout/wasp74_1.fits": {
+  "bytes": 40366080,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 8556606,
+  "xz 6": 8633036,
+  "bzip2 9": 8482199,
+  "pcodec 8": 7703219,
+  "JPEG-LS": 18490296,
+  "JPEG XL e7": 8248485
+ },
+ "holdout/wsrt_halogas.fits": {
+  "bytes": 4222080,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 19031,
+  "xz 6": 19468,
+  "bzip2 9": 22645,
+  "pcodec 8": 25247,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/adapt_solar.fits": {
+  "bytes": 3407040,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 2702364,
+  "xz 6": 2671692,
+  "bzip2 9": 3206666,
+  "pcodec 8": 2714621,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/aia_171.fits": {
+  "bytes": 4210560,
+  "kinds": [
+   ">i4"
+  ],
+  "zstd 19": 1387163,
+  "xz 6": 1330688,
+  "bzip2 9": 1329464,
+  "pcodec 8": 1311603,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/aia_94.fits": {
+  "bytes": 4210560,
+  "kinds": [
+   ">i4"
+  ],
+  "zstd 19": 845826,
+  "xz 6": 759264,
+  "bzip2 9": 726250,
+  "pcodec 8": 723015,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/alma_iras.fits": {
+  "bytes": 16859520,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 12485633,
+  "xz 6": 12343716,
+  "bzip2 9": 15818176,
+  "pcodec 8": 11951213,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/alma_logo.fits": {
+  "bytes": 18878400,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 15203459,
+  "xz 6": 15147800,
+  "bzip2 9": 17957242,
+  "pcodec 8": 16013452,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/alma_mom1.fits": {
+  "bytes": 1059840,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 2804,
+  "xz 6": 2924,
+  "bzip2 9": 2701,
+  "pcodec 8": 3151,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/ceres_psr_0.fits": {
+  "bytes": 4199040,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 3206672,
+  "xz 6": 3117656,
+  "bzip2 9": 3716176,
+  "pcodec 8": 3062457,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/ceres_psr_1.fits": {
+  "bytes": 4199040,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 3217703,
+  "xz 6": 3158540,
+  "bzip2 9": 3812781,
+  "pcodec 8": 3120965,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/earthshine_0.fits": {
+  "bytes": 32751360,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 9655162,
+  "xz 6": 9040716,
+  "bzip2 9": 9809997,
+  "pcodec 8": 8939335,
+  "JPEG-LS": 10842266,
+  "JPEG XL e7": 10284606
+ },
+ "holdout2/earthshine_1.fits": {
+  "bytes": 62631360,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 15737215,
+  "xz 6": 15510320,
+  "bzip2 9": 13030211,
+  "pcodec 8": 12584446,
+  "JPEG-LS": 14079405,
+  "JPEG XL e7": 13035878
+ },
+ "holdout2/emerlin.fits": {
+  "bytes": 2566080,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 2045331,
+  "xz 6": 2043472,
+  "bzip2 9": 2424359,
+  "pcodec 8": 2073623,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/frank_0.fits": {
+  "bytes": 731520,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 442936,
+  "xz 6": 443944,
+  "bzip2 9": 521548,
+  "pcodec 8": 457713,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/frank_1.fits": {
+  "bytes": 1370880,
+  "kinds": [
+   ">f8"
+  ],
+  "zstd 19": 383253,
+  "xz 6": 380984,
+  "bzip2 9": 433772,
+  "pcodec 8": 394419,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/hinode_sp.fits": {
+  "bytes": 3280320,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 1923770,
+  "xz 6": 1891100,
+  "bzip2 9": 3140740,
+  "pcodec 8": 2089134,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/hwo_sim_0.fits": {
+  "bytes": 538560,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 84290,
+  "xz 6": 86004,
+  "bzip2 9": 68733,
+  "pcodec 8": 74908,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/hwo_sim_1.fits": {
+  "bytes": 538560,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 96128,
+  "xz 6": 94740,
+  "bzip2 9": 79434,
+  "pcodec 8": 97171,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/irdis_dotau.fits": {
+  "bytes": 1964160,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 1341424,
+  "xz 6": 1342812,
+  "bzip2 9": 1543695,
+  "pcodec 8": 1390585,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/lco_floyds.fits": {
+  "bytes": 2154240,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 627096,
+  "xz 6": 570620,
+  "bzip2 9": 578880,
+  "pcodec 8": 595235,
+  "JPEG-LS": 562884,
+  "JPEG XL e7": 539844
+ },
+ "holdout2/lco_muscat3.fits": {
+  "bytes": 8542080,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 4468546,
+  "xz 6": 4494204,
+  "bzip2 9": 4374990,
+  "pcodec 8": 4324489,
+  "JPEG-LS": 4354340,
+  "JPEG XL e7": 4468529
+ },
+ "holdout2/lco_muscat4.fits": {
+  "bytes": 8542080,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 2746992,
+  "xz 6": 2730832,
+  "bzip2 9": 2811572,
+  "pcodec 8": 2691296,
+  "JPEG-LS": 2792159,
+  "JPEG XL e7": 2836097
+ },
+ "holdout2/lco_nres.fits": {
+  "bytes": 34246080,
+  "kinds": [
+   ">f4",
+   ">i2"
+  ],
+  "zstd 19": 9766039,
+  "xz 6": 9243556,
+  "bzip2 9": 9017606,
+  "pcodec 8": 9135265,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/lco_qhy600.fits": {
+  "bytes": 11540160,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 4219058,
+  "xz 6": 4044468,
+  "bzip2 9": 4224033,
+  "pcodec 8": 3985344,
+  "JPEG-LS": 4203686,
+  "JPEG XL e7": 4309270
+ },
+ "holdout2/lco_sbig.fits": {
+  "bytes": 13268160,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 5174871,
+  "xz 6": 5048468,
+  "bzip2 9": 5250736,
+  "pcodec 8": 5141431,
+  "JPEG-LS": 5217179,
+  "JPEG XL e7": 5351066
+ },
+ "holdout2/lco_sinistro.fits": {
+  "bytes": 34280640,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 9304572,
+  "xz 6": 8896588,
+  "bzip2 9": 8996989,
+  "pcodec 8": 8684561,
+  "JPEG-LS": 9075831,
+  "JPEG XL e7": 8855348
+ },
+ "holdout2/neutron_ct.fits": {
+  "bytes": 8398080,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 4336388,
+  "xz 6": 4150716,
+  "bzip2 9": 4096409,
+  "pcodec 8": 4149041,
+  "JPEG-LS": 3848732,
+  "JPEG XL e7": 3923179
+ },
+ "holdout2/ps1_stack.fits": {
+  "bytes": 79211520,
+  "kinds": [
+   ">i2"
+  ],
+  "zstd 19": 66995895,
+  "xz 6": 66595012,
+  "bzip2 9": 69485121,
+  "pcodec 8": 66643067,
+  "JPEG-LS": 67292839,
+  "JPEG XL e7": 66950964
+ },
+ "holdout2/root_oct_0.fits": {
+  "bytes": 14679360,
+  "kinds": [
+   "|u1"
+  ],
+  "zstd 19": 8703694,
+  "xz 6": 8159012,
+  "bzip2 9": 8846810,
+  "pcodec 8": null,
+  "JPEG-LS": 9781030,
+  "JPEG XL e7": 9499332
+ },
+ "holdout2/root_oct_1.fits": {
+  "bytes": 30283200,
+  "kinds": [
+   "|u1"
+  ],
+  "zstd 19": 11305350,
+  "xz 6": 10595544,
+  "bzip2 9": 9967023,
+  "pcodec 8": null,
+  "JPEG-LS": 12474522,
+  "JPEG XL e7": 12144846
+ },
+ "holdout2/wfc3_sim.fits": {
+  "bytes": 4253760,
+  "kinds": [
+   ">f4"
+  ],
+  "zstd 19": 3403958,
+  "xz 6": 3421560,
+  "bzip2 9": 3923854,
+  "pcodec 8": 3466621,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/yrs_aurora_0.fits": {
+  "bytes": 1054080,
+  "kinds": [
+   ">i4"
+  ],
+  "zstd 19": 257375,
+  "xz 6": 224860,
+  "bzip2 9": 223338,
+  "pcodec 8": 219166,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ },
+ "holdout2/yrs_aurora_1.fits": {
+  "bytes": 1054080,
+  "kinds": [
+   ">i4"
+  ],
+  "zstd 19": 260163,
+  "xz 6": 227228,
+  "bzip2 9": 225063,
+  "pcodec 8": 220788,
+  "JPEG-LS": null,
+  "JPEG XL e7": null
+ }
+}

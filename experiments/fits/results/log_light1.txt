@@ -1,0 +1,12 @@
+light1 [4016, 6016] piso ruido ~ 6.231 bpp
+  fpack Rice                 9.306 bpp  (0.5 s)
+  fpack GZIP2                8.314 bpp  (3.0 s)
+  fpack Hcompress            8.223 bpp  (0.9 s)
+  gzip -9 (archivo)          9.43 bpp  (2.6 s)
+  zstd 19 + shuffle          7.856 bpp  (27.5 s)
+  xz 9 + shuffle             7.124 bpp  (32.4 s)
+  JPEG-LS (mosaico)          8.919 bpp  (1.1 s)
+  JPEG XL e7 (mosaico)       7.437 bpp  (11.8 s)
+  JPEG-LS (4 planos)         6.598 bpp  (1.1 s)
+  JPEG XL e7 (4 planos)      6.373 bpp  (18.9 s)
+  JPEG XL e9 (4 planos)      6.44 bpp  (90.0 s)

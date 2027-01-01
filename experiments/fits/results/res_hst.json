@@ -1,0 +1,53 @@
+{
+ "name": "hst",
+ "shape": [
+  1059,
+  1059
+ ],
+ "raw": 2242962,
+ "dtype": "uint16",
+ "bayer": null,
+ "floor_bpp": 8.888,
+ "results": {
+  "fpack Rice": {
+   "bytes": 1437120,
+   "bpp": 10.252,
+   "sec": 0.1
+  },
+  "fpack GZIP2": {
+   "bytes": 1442880,
+   "bpp": 10.293,
+   "sec": 0.2
+  },
+  "fpack Hcompress": {
+   "bytes": null,
+   "bpp": null,
+   "sec": "Last tile along 2nd dimension has less than 4 pixels"
+  },
+  "gzip -9 (archivo)": {
+   "bytes": 740927,
+   "bpp": 5.285,
+   "sec": 0.1
+  },
+  "zstd 19 + shuffle": {
+   "bytes": 750309,
+   "bpp": 5.352,
+   "sec": 1.4
+  },
+  "xz 9 + shuffle": {
+   "bytes": 695776,
+   "bpp": 4.963,
+   "sec": 2.0
+  },
+  "JPEG-LS (mosaico)": {
+   "bytes": 1177419,
+   "bpp": 8.399,
+   "sec": 0.1
+  },
+  "JPEG XL e7 (mosaico)": {
+   "bytes": 582063,
+   "bpp": 4.152,
+   "sec": 0.8
+  }
+ }
+}

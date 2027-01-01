@@ -1,0 +1,41 @@
+[package]
+name = "fitszip"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.88"
+authors = ["Daian Gan"]
+description = "Lossless compressor for FITS files that beats fpack on raw camera frames and processed images"
+license = "MIT"
+repository = "https://github.com/daiangan/fitszip"
+readme = "README.md"
+keywords = ["fits", "astronomy", "compression", "lossless", "astrophotography"]
+categories = ["compression", "science", "command-line-utilities"]
+include = ["/src", "/tests", "/docs/FORMAT.md", "/README.md", "/LICENSE", "/CHANGELOG.md"]
+
+[features]
+# Opens the coders to the experiments in experiments/rust. Not part of the public interface.
+internals = []
+
+[dependencies]
+flate2 = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[[example]]
+name = "ideas"
+path = "experiments/rust/ideas.rs"
+required-features = ["internals"]
+
+[[example]]
+name = "int_as_float"
+path = "experiments/rust/int_as_float.rs"
+required-features = ["internals"]
+
+[[example]]
+name = "mix"
+path = "experiments/rust/mix.rs"
+required-features = ["internals"]

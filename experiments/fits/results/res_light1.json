@@ -1,0 +1,68 @@
+{
+ "name": "light1",
+ "shape": [
+  4016,
+  6016
+ ],
+ "raw": 48320512,
+ "dtype": "uint16",
+ "bayer": "RGGB",
+ "floor_bpp": 6.231,
+ "results": {
+  "fpack Rice": {
+   "bytes": 28105920,
+   "bpp": 9.306,
+   "sec": 0.5
+  },
+  "fpack GZIP2": {
+   "bytes": 25107840,
+   "bpp": 8.314,
+   "sec": 3.0
+  },
+  "fpack Hcompress": {
+   "bytes": 24834240,
+   "bpp": 8.223,
+   "sec": 0.9
+  },
+  "gzip -9 (archivo)": {
+   "bytes": 28478013,
+   "bpp": 9.43,
+   "sec": 2.6
+  },
+  "zstd 19 + shuffle": {
+   "bytes": 23726870,
+   "bpp": 7.856,
+   "sec": 27.5
+  },
+  "xz 9 + shuffle": {
+   "bytes": 21515696,
+   "bpp": 7.124,
+   "sec": 32.4
+  },
+  "JPEG-LS (mosaico)": {
+   "bytes": 26935891,
+   "bpp": 8.919,
+   "sec": 1.1
+  },
+  "JPEG XL e7 (mosaico)": {
+   "bytes": 22461076,
+   "bpp": 7.437,
+   "sec": 11.8
+  },
+  "JPEG-LS (4 planos)": {
+   "bytes": 19926965,
+   "bpp": 6.598,
+   "sec": 1.1
+  },
+  "JPEG XL e7 (4 planos)": {
+   "bytes": 19247161,
+   "bpp": 6.373,
+   "sec": 18.9
+  },
+  "JPEG XL e9 (4 planos)": {
+   "bytes": 19448734,
+   "bpp": 6.44,
+   "sec": 90.0
+  }
+ }
+}

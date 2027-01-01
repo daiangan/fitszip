@@ -1,0 +1,5 @@
+image                    ideal           fast            max         best fpack     JPEG XL e7   bits per pixel, excess over the ideal
+Gaussian, sigma 2        3.061   3.178  +3.8%   3.091  +1.0% hcompw  3.653 +19.3%   3.310  +8.1%
+Gaussian, sigma 10       5.370   5.510  +2.6%   5.404  +0.6% hcompw  5.768  +7.4%   5.860  +9.1%
+Gaussian, sigma 50       7.687   7.856  +2.2%   7.726  +0.5% hcompw  8.058  +4.8%   8.248  +7.3%
+Poisson                  7.206   7.364  +2.2%   7.241  +0.5% hcompw  7.570  +5.1%   7.757  +7.7%

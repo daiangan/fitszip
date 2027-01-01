@@ -1,0 +1,17 @@
+light_01.fits    g2w      11.28 MB  fast -21.6 %  max -23.4 %
+light_02.fits    g2w      11.41 MB  fast -22.3 %  max -24.1 %
+light_03.fits    g2w      11.19 MB  fast -21.5 %  max -23.4 %
+light_04.fits    g2w      11.72 MB  fast -21.0 %  max -22.9 %
+dark_01.fits     g2w       3.61 MB  fast -26.3 %  max -27.1 %
+dark_02.fits     g2w       4.11 MB  fast -27.3 %  max -28.1 %
+dark_03.fits     g2w       3.45 MB  fast -26.8 %  max -27.6 %
+dark_04.fits     g2w       6.28 MB  fast -16.3 %  max -19.9 %
+dark_05.fits     g2w       7.01 MB  fast -14.6 %  max -18.8 %
+dark_06.fits     g2w       7.51 MB  fast -15.0 %  max -19.1 %
+bias_01.fits     hcompw    3.92 MB  fast -13.0 %  max -16.0 %
+bias_02.fits     g2w       3.10 MB  fast -29.8 %  max -30.5 %
+bias_03.fits     g2w       5.64 MB  fast -18.9 %  max -21.5 %
+bias_04.fits     g2w       5.80 MB  fast -18.2 %  max -20.7 %
+flat_01.fits     g2w      15.33 MB  fast -15.8 %  max -17.1 %
+flat_02.fits     g2w      15.24 MB  fast -16.3 %  max -17.6 %
+total fpack 126.6 MB fast -19.4 % max -21.4 %

@@ -1,0 +1,230 @@
+[
+ {
+  "file": "user/stacks/stack_01.fit",
+  "bytes": 620786880,
+  "pixels": 155194752,
+  "m": {
+   "gzip1": {
+    "bytes": 507136320,
+    "bpp": 26.142,
+    "tc": 28.89,
+    "td": 6.53,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 436821120,
+    "bpp": 22.517,
+    "tc": 21.88,
+    "td": 6.46,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 412361280,
+    "bpp": 21.256,
+    "tc": 21.8,
+    "td": 5.14,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 390973533,
+   "bpp": 20.154,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -5.2
+ },
+ {
+  "file": "user/stacks/stack_02.fit",
+  "bytes": 331444800,
+  "pixels": 82859238,
+  "m": {
+   "gzip1": {
+    "bytes": 273723840,
+    "bpp": 26.428,
+    "tc": 16.52,
+    "td": 3.33,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 238890240,
+    "bpp": 23.065,
+    "tc": 9.47,
+    "td": 2.53,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 223531200,
+    "bpp": 21.582,
+    "tc": 10.95,
+    "td": 2.19,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 212896518,
+   "bpp": 20.555,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -4.8
+ },
+ {
+  "file": "user/stacks/stack_03.fit",
+  "bytes": 344897280,
+  "pixels": 86222304,
+  "m": {
+   "gzip1": {
+    "bytes": 273948480,
+    "bpp": 25.418,
+    "tc": 15.7,
+    "td": 3.52,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 234486720,
+    "bpp": 21.756,
+    "tc": 13.29,
+    "td": 5.13,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 219945600,
+    "bpp": 20.407,
+    "tc": 17.75,
+    "td": 3.98,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 209367726,
+   "bpp": 19.426,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -4.8
+ },
+ {
+  "file": "user/stacks/stack_04.fit",
+  "bytes": 149627520,
+  "pixels": 37405095,
+  "m": {
+   "gzip1": {
+    "bytes": 123318720,
+    "bpp": 26.375,
+    "tc": 11.37,
+    "td": 1.68,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 107904960,
+    "bpp": 23.078,
+    "tc": 6.44,
+    "td": 1.49,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 101217600,
+    "bpp": 21.648,
+    "tc": 5.38,
+    "td": 1.49,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 96849259,
+   "bpp": 20.714,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -4.3
+ },
+ {
+  "file": "user/final_images/final_01.fit",
+  "bytes": 504322560,
+  "pixels": 126077766,
+  "m": {
+   "gzip1": {
+    "bytes": 429488640,
+    "bpp": 27.252,
+    "tc": 28.9,
+    "td": 5.28,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 367332480,
+    "bpp": 23.308,
+    "tc": 14.26,
+    "td": 3.59,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 347970240,
+    "bpp": 22.08,
+    "tc": 17.7,
+    "td": 3.21,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 280620690,
+   "bpp": 17.806,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -19.4
+ },
+ {
+  "file": "user/final_images/final_02.fit",
+  "bytes": 398039040,
+  "pixels": 99507450,
+  "m": {
+   "gzip1": {
+    "bytes": 332726400,
+    "bpp": 26.75,
+    "tc": 19.47,
+    "td": 4.16,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 286476480,
+    "bpp": 23.032,
+    "tc": 11.8,
+    "td": 3.33,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 265063680,
+    "bpp": 21.31,
+    "tc": 17.86,
+    "td": 4.49,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 213264527,
+   "bpp": 17.146,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -19.5
+ }
+]

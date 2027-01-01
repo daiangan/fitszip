@@ -1,0 +1,10 @@
+target/
+data/*
+!data/.gitkeep
+*.fq
+__pycache__/
+.venv/
+tools/
+local/
+*.fzip
+!tests/golden/*.fzip

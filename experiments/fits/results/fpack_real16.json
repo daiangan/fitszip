@@ -1,0 +1,1082 @@
+[
+ {
+  "file": "user/lights/light_01.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 16341120,
+    "bpp": 11.179,
+    "tc": 0.25,
+    "td": 0.28,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 11859840,
+    "bpp": 8.113,
+    "tc": 0.7,
+    "td": 0.72,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 13685760,
+    "bpp": 9.362,
+    "tc": 1.03,
+    "td": 0.29,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 12096000,
+    "bpp": 8.275,
+    "tc": 0.77,
+    "td": 0.27,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 11283840,
+    "bpp": 7.719,
+    "tc": 1.09,
+    "td": 0.31,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 8846326,
+   "bpp": 6.052,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -21.6
+ },
+ {
+  "file": "user/lights/light_02.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 16410240,
+    "bpp": 11.226,
+    "tc": 0.27,
+    "td": 0.24,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 11946240,
+    "bpp": 8.172,
+    "tc": 0.68,
+    "td": 0.71,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 13705920,
+    "bpp": 9.376,
+    "tc": 1.02,
+    "td": 0.3,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 12222720,
+    "bpp": 8.361,
+    "tc": 0.79,
+    "td": 0.28,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 11407680,
+    "bpp": 7.804,
+    "tc": 1.11,
+    "td": 0.3,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 8858409,
+   "bpp": 6.06,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -22.3
+ },
+ {
+  "file": "user/lights/light_03.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 16283520,
+    "bpp": 11.139,
+    "tc": 0.27,
+    "td": 0.26,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 11871360,
+    "bpp": 8.121,
+    "tc": 0.67,
+    "td": 0.7,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 13556160,
+    "bpp": 9.274,
+    "tc": 1.02,
+    "td": 0.28,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 11940480,
+    "bpp": 8.168,
+    "tc": 0.76,
+    "td": 0.28,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 11185920,
+    "bpp": 7.652,
+    "tc": 1.09,
+    "td": 0.29,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 8778110,
+   "bpp": 6.005,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -21.5
+ },
+ {
+  "file": "user/lights/light_04.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 17398080,
+    "bpp": 11.902,
+    "tc": 0.34,
+    "td": 0.25,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 12623040,
+    "bpp": 8.635,
+    "tc": 0.67,
+    "td": 0.78,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 14060160,
+    "bpp": 9.618,
+    "tc": 1.14,
+    "td": 0.29,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 12588480,
+    "bpp": 8.612,
+    "tc": 1.73,
+    "td": 0.53,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 11724480,
+    "bpp": 8.021,
+    "tc": 1.33,
+    "td": 0.27,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 9262410,
+   "bpp": 6.336,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -21.0
+ },
+ {
+  "file": "user/darks/dark_01.fits",
+  "bytes": 16594560,
+  "pixels": 8294400,
+  "m": {
+   "rice(default)": {
+    "bytes": 7597440,
+    "bpp": 7.328,
+    "tc": 0.24,
+    "td": 0.19,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 4536000,
+    "bpp": 4.375,
+    "tc": 0.44,
+    "td": 0.49,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 4939200,
+    "bpp": 4.764,
+    "tc": 0.55,
+    "td": 0.17,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 3818880,
+    "bpp": 3.683,
+    "tc": 0.48,
+    "td": 0.16,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 3605760,
+    "bpp": 3.478,
+    "tc": 0.35,
+    "td": 0.17,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 2656854,
+   "bpp": 2.563,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -26.3
+ },
+ {
+  "file": "user/darks/dark_02.fits",
+  "bytes": 16594560,
+  "pixels": 8294400,
+  "m": {
+   "rice(default)": {
+    "bytes": 7960320,
+    "bpp": 7.678,
+    "tc": 0.2,
+    "td": 0.18,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 4965120,
+    "bpp": 4.789,
+    "tc": 0.44,
+    "td": 0.47,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 5400000,
+    "bpp": 5.208,
+    "tc": 0.57,
+    "td": 0.18,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 4363200,
+    "bpp": 4.208,
+    "tc": 0.5,
+    "td": 0.18,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 4109760,
+    "bpp": 3.964,
+    "tc": 0.38,
+    "td": 0.21,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 2985844,
+   "bpp": 2.88,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -27.3
+ },
+ {
+  "file": "user/darks/dark_03.fits",
+  "bytes": 16594560,
+  "pixels": 8294400,
+  "m": {
+   "rice(default)": {
+    "bytes": 7459200,
+    "bpp": 7.194,
+    "tc": 0.28,
+    "td": 0.17,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 4357440,
+    "bpp": 4.203,
+    "tc": 0.44,
+    "td": 0.47,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 4775040,
+    "bpp": 4.606,
+    "tc": 0.78,
+    "td": 0.37,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 3663360,
+    "bpp": 3.533,
+    "tc": 0.87,
+    "td": 0.28,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 3450240,
+    "bpp": 3.328,
+    "tc": 0.59,
+    "td": 0.31,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 2525729,
+   "bpp": 2.436,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -26.8
+ },
+ {
+  "file": "user/darks/dark_04.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 9120960,
+    "bpp": 6.24,
+    "tc": 0.22,
+    "td": 0.21,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 7634880,
+    "bpp": 5.223,
+    "tc": 0.66,
+    "td": 1.16,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 8069760,
+    "bpp": 5.52,
+    "tc": 1.15,
+    "td": 0.38,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 6540480,
+    "bpp": 4.474,
+    "tc": 1.31,
+    "td": 0.59,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 6278400,
+    "bpp": 4.295,
+    "tc": 0.78,
+    "td": 0.31,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 5257993,
+   "bpp": 3.597,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -16.3
+ },
+ {
+  "file": "user/darks/dark_05.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 9892800,
+    "bpp": 6.768,
+    "tc": 0.51,
+    "td": 0.56,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 8657280,
+    "bpp": 5.922,
+    "tc": 1.21,
+    "td": 1.43,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 8971200,
+    "bpp": 6.137,
+    "tc": 1.6,
+    "td": 0.39,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 7246080,
+    "bpp": 4.957,
+    "tc": 0.92,
+    "td": 0.32,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 7009920,
+    "bpp": 4.795,
+    "tc": 0.6,
+    "td": 0.26,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 5983788,
+   "bpp": 4.093,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -14.6
+ },
+ {
+  "file": "user/darks/dark_06.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 10327680,
+    "bpp": 7.065,
+    "tc": 0.35,
+    "td": 0.35,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 9126720,
+    "bpp": 6.243,
+    "tc": 1.62,
+    "td": 1.34,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 9489600,
+    "bpp": 6.492,
+    "tc": 1.09,
+    "td": 0.33,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 7735680,
+    "bpp": 5.292,
+    "tc": 0.9,
+    "td": 0.55,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 7505280,
+    "bpp": 5.134,
+    "tc": 1.11,
+    "td": 0.42,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 6383065,
+   "bpp": 4.367,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -15.0
+ },
+ {
+  "file": "user/flats/flat_01.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 23613120,
+    "bpp": 16.153,
+    "tc": 0.34,
+    "td": 0.23,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 16660800,
+    "bpp": 11.397,
+    "tc": 0.92,
+    "td": 1.07,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 18135360,
+    "bpp": 12.406,
+    "tc": 2.65,
+    "td": 0.79,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 16914240,
+    "bpp": 11.571,
+    "tc": 2.01,
+    "td": 0.44,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 15333120,
+    "bpp": 10.489,
+    "tc": 1.64,
+    "td": 0.32,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 12903576,
+   "bpp": 8.827,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -15.8
+ },
+ {
+  "file": "user/flats/flat_02.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 23613120,
+    "bpp": 16.153,
+    "tc": 0.62,
+    "td": 0.4,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 17274240,
+    "bpp": 11.817,
+    "tc": 1.35,
+    "td": 1.14,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 18167040,
+    "bpp": 12.428,
+    "tc": 1.68,
+    "td": 0.65,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 16787520,
+    "bpp": 11.484,
+    "tc": 2.02,
+    "td": 0.63,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 15243840,
+    "bpp": 10.428,
+    "tc": 2.72,
+    "td": 0.38,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 12753047,
+   "bpp": 8.724,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -16.3
+ },
+ {
+  "file": "user/biases/bias_01.fits",
+  "bytes": 16594560,
+  "pixels": 8294400,
+  "m": {
+   "rice(default)": {
+    "bytes": 4127040,
+    "bpp": 3.981,
+    "tc": 0.22,
+    "td": 0.24,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 4032000,
+    "bpp": 3.889,
+    "tc": 0.47,
+    "td": 0.5,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 6050880,
+    "bpp": 5.836,
+    "tc": 0.73,
+    "td": 0.24,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 6557760,
+    "bpp": 6.325,
+    "tc": 1.44,
+    "td": 0.43,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 5958720,
+    "bpp": 5.747,
+    "tc": 0.91,
+    "td": 0.33,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 3411374,
+   "bpp": 3.29,
+   "file_ok": true
+  },
+  "best": "hcomp",
+  "vs_best_%": -15.4
+ },
+ {
+  "file": "user/biases/bias_02.fits",
+  "bytes": 16594560,
+  "pixels": 8294400,
+  "m": {
+   "rice(default)": {
+    "bytes": 7107840,
+    "bpp": 6.856,
+    "tc": 0.38,
+    "td": 0.33,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 3888000,
+    "bpp": 3.75,
+    "tc": 0.68,
+    "td": 0.56,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 4331520,
+    "bpp": 4.178,
+    "tc": 1.0,
+    "td": 0.44,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 3303360,
+    "bpp": 3.186,
+    "tc": 0.97,
+    "td": 0.38,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 3098880,
+    "bpp": 2.989,
+    "tc": 0.61,
+    "td": 0.34,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 2175043,
+   "bpp": 2.098,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -29.8
+ },
+ {
+  "file": "user/biases/bias_03.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 8455680,
+    "bpp": 5.784,
+    "tc": 0.29,
+    "td": 0.29,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 6603840,
+    "bpp": 4.518,
+    "tc": 1.06,
+    "td": 1.22,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 7263360,
+    "bpp": 4.969,
+    "tc": 1.26,
+    "td": 0.49,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 5889600,
+    "bpp": 4.029,
+    "tc": 1.31,
+    "td": 0.52,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 5639040,
+    "bpp": 3.858,
+    "tc": 0.61,
+    "td": 0.28,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 4570889,
+   "bpp": 3.127,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -18.9
+ },
+ {
+  "file": "user/biases/bias_04.fits",
+  "bytes": 23397120,
+  "pixels": 11694368,
+  "m": {
+   "rice(default)": {
+    "bytes": 8619840,
+    "bpp": 5.897,
+    "tc": 0.5,
+    "td": 0.44,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 6793920,
+    "bpp": 4.648,
+    "tc": 0.91,
+    "td": 1.09,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 7470720,
+    "bpp": 5.111,
+    "tc": 1.31,
+    "td": 0.46,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 6042240,
+    "bpp": 4.133,
+    "tc": 0.81,
+    "td": 0.31,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 5800320,
+    "bpp": 3.968,
+    "tc": 0.57,
+    "td": 0.26,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 4745975,
+   "bpp": 3.247,
+   "file_ok": true
+  },
+  "best": "gzip2 whole",
+  "vs_best_%": -18.2
+ },
+ {
+  "file": "mono/light1.fits",
+  "bytes": 40366080,
+  "pixels": 20181312,
+  "m": {
+   "rice(default)": {
+    "bytes": 24598080,
+    "bpp": 9.751,
+    "tc": 0.48,
+    "td": 0.6,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 16957440,
+    "bpp": 6.722,
+    "tc": 2.19,
+    "td": 1.62,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 19238400,
+    "bpp": 7.626,
+    "tc": 2.98,
+    "td": 0.63,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 18768960,
+    "bpp": 7.44,
+    "tc": 1.77,
+    "td": 0.57,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 17009280,
+    "bpp": 6.743,
+    "tc": 1.42,
+    "td": 0.59,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 12951481,
+   "bpp": 5.134,
+   "file_ok": true
+  },
+  "best": "hcomp",
+  "vs_best_%": -23.6
+ },
+ {
+  "file": "mono/light4.fits",
+  "bytes": 40366080,
+  "pixels": 20181312,
+  "m": {
+   "rice(default)": {
+    "bytes": 23408640,
+    "bpp": 9.279,
+    "tc": 0.43,
+    "td": 0.5,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 15888960,
+    "bpp": 6.298,
+    "tc": 1.75,
+    "td": 2.18,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 18181440,
+    "bpp": 7.207,
+    "tc": 1.88,
+    "td": 0.55,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 17758080,
+    "bpp": 7.039,
+    "tc": 1.67,
+    "td": 0.6,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 16073280,
+    "bpp": 6.372,
+    "tc": 1.39,
+    "td": 0.54,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 11838108,
+   "bpp": 4.693,
+   "file_ok": true
+  },
+  "best": "hcomp",
+  "vs_best_%": -25.5
+ },
+ {
+  "file": "mono/flat_L.fits",
+  "bytes": 40366080,
+  "pixels": 20181312,
+  "m": {
+   "rice(default)": {
+    "bytes": 24615360,
+    "bpp": 9.758,
+    "tc": 0.48,
+    "td": 0.41,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 23774400,
+    "bpp": 9.424,
+    "tc": 1.3,
+    "td": 1.55,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 31700160,
+    "bpp": 12.566,
+    "tc": 2.29,
+    "td": 0.63,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 28229760,
+    "bpp": 11.19,
+    "tc": 1.69,
+    "td": 0.52,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 26040960,
+    "bpp": 10.323,
+    "tc": 1.53,
+    "td": 0.39,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 23133057,
+   "bpp": 9.17,
+   "file_ok": true
+  },
+  "best": "hcomp",
+  "vs_best_%": -2.7
+ },
+ {
+  "file": "arp316/CFA/Arp316_Session2_CFA_00001.fit.gz",
+  "bytes": 48323520,
+  "pixels": 24160256,
+  "m": {
+   "rice(default)": {
+    "bytes": 28722240,
+    "bpp": 9.511,
+    "tc": 0.42,
+    "td": 0.44,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "hcomp": {
+    "bytes": 24255360,
+    "bpp": 8.031,
+    "tc": 1.19,
+    "td": 1.23,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip1": {
+    "bytes": 29430720,
+    "bpp": 9.745,
+    "tc": 1.73,
+    "td": 0.5,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2": {
+    "bytes": 26173440,
+    "bpp": 8.667,
+    "tc": 1.16,
+    "td": 0.44,
+    "pixels_ok": true,
+    "file_ok": true
+   },
+   "gzip2 whole": {
+    "bytes": 25467840,
+    "bpp": 8.433,
+    "tc": 1.5,
+    "td": 0.52,
+    "pixels_ok": true,
+    "file_ok": true
+   }
+  },
+  "fitsq": {
+   "bytes": 19223076,
+   "bpp": 6.365,
+   "file_ok": true
+  },
+  "best": "hcomp",
+  "vs_best_%": -20.7
+ }
+]

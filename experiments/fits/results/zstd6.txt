@@ -1,0 +1,7 @@
+lights        n=4 raw 94 zstd6 47 fitsq 36 MB  -24.2 %
+darks         n=6 raw 120 zstd6 34 fitsq 26 MB  -25.2 %
+flats         n=2 raw 47 zstd6 36 fitsq 26 MB  -29.5 %
+biases        n=4 raw 80 zstd6 21 fitsq 15 MB  -28.0 %
+stacks        n=4 raw 1447 zstd6 1147 fitsq 910 MB  -20.6 %
+final_images  n=2 raw 902 zstd6 748 fitsq 494 MB  -34.0 %
+TOTAL         n=22 raw 2689 zstd6 2033 fitsq 1506 MB  -25.9 %

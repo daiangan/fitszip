@@ -1,0 +1,10 @@
+leg_int_0.fits data/INT/int20040906_00421872_img0.fits
+leg_int_1.fits data/INT/int20100602_00735918_img0.fits
+leg_jkt_0.fits data/JKT/jkt19980403_00032950_img0.fits
+leg_jkt_1.fits data/JKT/jkt20011212_00201542_img0.fits
+leg_lco_0.fits data/LCO/coj0m403.fits
+leg_lco_1.fits data/LCO/elp0m411.fits
+leg_tjo_0.fits data/TJO/M45_E_B_001_60s_img0.fits
+leg_tjo_1.fits data/TJO/M45_NO_V_003_60s_img0.fits
+leg_wht_0.fits data/WHT/wht19951018_00166581_img0.fits
+leg_wht_1.fits data/WHT/wht20170312_02516129_img0.fits

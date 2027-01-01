@@ -1,0 +1,482 @@
+[
+ {
+  "file": "user\\lights\\light_01.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 3.77,
+  "t_d": 0.82,
+  "fitsq": 6.052,
+  "n_exceptions": 658,
+  "gcd": 4,
+  "jls_prep": 6.266,
+  "jxl7_prep": 6.395,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\lights\\light_02.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 3.0,
+  "t_d": 0.93,
+  "fitsq": 6.06,
+  "n_exceptions": 669,
+  "gcd": 4,
+  "jls_prep": 6.279,
+  "jxl7_prep": 6.405,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\lights\\light_03.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.89,
+  "t_d": 0.98,
+  "fitsq": 6.005,
+  "n_exceptions": 599,
+  "gcd": 4,
+  "jls_prep": 6.213,
+  "jxl7_prep": 6.342,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\lights\\light_04.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.91,
+  "t_d": 0.82,
+  "fitsq": 6.336,
+  "n_exceptions": 822,
+  "gcd": 4,
+  "jls_prep": 6.545,
+  "jxl7_prep": 6.679,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\flats\\flat_01.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "FLAT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.81,
+  "t_d": 1.06,
+  "fitsq": 8.827,
+  "n_exceptions": 0,
+  "gcd": 4,
+  "jls_prep": 9.0,
+  "jxl7_prep": 9.225,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\flats\\flat_02.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "FLAT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 3.01,
+  "t_d": 0.98,
+  "fitsq": 8.724,
+  "n_exceptions": 6,
+  "gcd": 4,
+  "jls_prep": 8.905,
+  "jxl7_prep": 9.123,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_01.fits",
+  "camera": "ATR585C",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.69,
+  "t_d": 0.6,
+  "fitsq": 2.563,
+  "n_exceptions": 475,
+  "gcd": 16,
+  "jls_prep": 3.005,
+  "jxl7_prep": 2.815,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_02.fits",
+  "camera": "ATR585C",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.48,
+  "t_d": 0.42,
+  "fitsq": 2.88,
+  "n_exceptions": 472,
+  "gcd": 16,
+  "jls_prep": 3.435,
+  "jxl7_prep": 3.146,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_03.fits",
+  "camera": "ATR585C",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.5,
+  "t_d": 0.63,
+  "fitsq": 2.436,
+  "n_exceptions": 500,
+  "gcd": 16,
+  "jls_prep": 2.87,
+  "jxl7_prep": 2.688,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_04.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.43,
+  "t_d": 0.69,
+  "fitsq": 3.597,
+  "n_exceptions": 213,
+  "gcd": 4,
+  "jls_prep": 3.945,
+  "jxl7_prep": 3.75,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_05.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.4,
+  "t_d": 0.8,
+  "fitsq": 4.093,
+  "n_exceptions": 541,
+  "gcd": 4,
+  "jls_prep": 4.51,
+  "jxl7_prep": 4.239,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_06.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.64,
+  "t_d": 0.79,
+  "fitsq": 4.367,
+  "n_exceptions": 770,
+  "gcd": 4,
+  "jls_prep": 4.824,
+  "jxl7_prep": 4.523,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_01.fits",
+  "camera": "ATR585C",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.99,
+  "t_d": 0.74,
+  "fitsq": 3.29,
+  "n_exceptions": 0,
+  "gcd": 1,
+  "jls_prep": 3.677,
+  "jxl7_prep": 3.469,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   25.57,
+   25.07,
+   24.43,
+   24.93
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_02.fits",
+  "camera": "ATR585C",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.53,
+  "t_d": 0.32,
+  "fitsq": 2.098,
+  "n_exceptions": 454,
+  "gcd": 16,
+  "jls_prep": 2.564,
+  "jxl7_prep": 2.339,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_03.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 3.07,
+  "t_d": 1.03,
+  "fitsq": 3.127,
+  "n_exceptions": 0,
+  "gcd": 4,
+  "jls_prep": 3.492,
+  "jxl7_prep": 3.288,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_04.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.22,
+  "t_d": 0.69,
+  "fitsq": 3.247,
+  "n_exceptions": 0,
+  "gcd": 4,
+  "jls_prep": 3.612,
+  "jxl7_prep": 3.415,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "mono\\light1.fits",
+  "camera": "ZWO ASI183MM Pro",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 8.73,
+  "t_d": 3.61,
+  "fitsq": 5.134,
+  "n_exceptions": 0,
+  "gcd": 16,
+  "jls_prep": 5.387,
+  "jxl7_prep": 5.446,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "mono\\light4.fits",
+  "camera": "ZWO ASI183MM Pro",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 4.9,
+  "t_d": 2.67,
+  "fitsq": 4.693,
+  "n_exceptions": 0,
+  "gcd": 16,
+  "jls_prep": 4.922,
+  "jxl7_prep": 4.941,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "mono\\flat_L.fits",
+  "camera": "ZWO ASI183MM Pro",
+  "type": null,
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 8.06,
+  "t_d": 3.58,
+  "fitsq": 9.17,
+  "n_exceptions": 0,
+  "gcd": 1,
+  "jls_prep": 9.334,
+  "jxl7_prep": 9.541,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   25.0,
+   24.98,
+   25.01,
+   25.01
+  ]
+ },
+ {
+  "file": "arp316\\CFA\\Arp316_Session2_CFA_00001.fit.gz",
+  "camera": "Nikon D7200",
+  "type": null,
+  "ok": {
+   "fitsq": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 3.65,
+  "t_d": 1.33,
+  "fitsq": 6.365,
+  "n_exceptions": 0,
+  "gcd": 1,
+  "jls_prep": 6.56,
+  "jxl7_prep": 6.317,
+  "vs_best_fpack_%": NaN,
+  "low2bits_%": [
+   24.29,
+   25.41,
+   25.36,
+   24.93
+  ]
+ }
+]

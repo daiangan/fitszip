@@ -1,0 +1,8 @@
+light_s2 [4016, 6016] piso ruido ~ 6.177 bpp
+  fpack Rice                 9.51 bpp  (0.3 s)
+  gzip -9 (archivo)          9.39 bpp  (2.6 s)
+  zstd 19 + shuffle          7.982 bpp  (25.6 s)
+  JPEG-LS (mosaico)          8.658 bpp  (1.1 s)
+  JPEG XL e7 (mosaico)       7.272 bpp  (11.3 s)
+  JPEG-LS (4 planos)         6.56 bpp  (1.1 s)
+  JPEG XL e7 (4 planos)      6.317 bpp  (16.7 s)

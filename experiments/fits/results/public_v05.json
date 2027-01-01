@@ -1,0 +1,790 @@
+[
+ {
+  "file": "2mass_j.fits",
+  "bytes": 1045440,
+  "fpack": {
+   "rice": 630720,
+   "ricew": 622080,
+   "hcomp": 673920,
+   "hcompw": 656640,
+   "g1": 806400,
+   "g2": 722880,
+   "g2w": 645120
+  },
+  "kind": "16 2D",
+  "fast": 550186,
+  "mode": 3,
+  "max": 530395,
+  "fpack_failed": {},
+  "best": "ricew"
+ },
+ {
+  "file": "alfosc_bias.fits",
+  "bytes": 18079800,
+  "fpack": {},
+  "kind": "-32 2D",
+  "fast": 3990109,
+  "mode": 2,
+  "max": 3990109,
+  "fpack_failed": {
+   "g1": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\alfosc_bias.fits\n  in HDU number 1\nI",
+   "g2": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\alfosc_bias.fits\n  in HDU number 1\nI",
+   "g2w": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\alfosc_bias.fits\n  in HDU number 1\nI"
+  }
+ },
+ {
+  "file": "alfosc_flat.fits",
+  "bytes": 18079800,
+  "fpack": {},
+  "kind": "-32 2D",
+  "fast": 7273447,
+  "mode": 2,
+  "max": 7273447,
+  "fpack_failed": {
+   "g1": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\alfosc_flat.fits\n  in HDU number 1\nI",
+   "g2": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\alfosc_flat.fits\n  in HDU number 1\nI",
+   "g2w": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\alfosc_flat.fits\n  in HDU number 1\nI"
+  }
+ },
+ {
+  "file": "alfosc_light.fits",
+  "bytes": 18080640,
+  "fpack": {
+   "rice": 5195520,
+   "ricew": 5175360,
+   "hcomp": 5034240,
+   "hcompw": 4991040,
+   "g1": 8377920,
+   "g2": 6022080,
+   "g2w": 5448960
+  },
+  "kind": "32 2D",
+  "fast": 7174121,
+  "mode": 0,
+  "max": 7174121,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "bw3_tar_0.fits",
+  "bytes": 3553920,
+  "fpack": {
+   "rice": 1514880,
+   "ricew": 1503360,
+   "hcomp": 803520,
+   "hcompw": 786240,
+   "g1": 938880,
+   "g2": 725760,
+   "g2w": 648000
+  },
+  "kind": "16 2D",
+  "fast": 476077,
+  "mode": 3,
+  "max": 440399,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "ckoirama_0.fits",
+  "bytes": 8395200,
+  "fpack": {
+   "rice": 3280320,
+   "ricew": 3260160,
+   "hcomp": 3136320,
+   "hcompw": 3087360,
+   "g1": 4389120,
+   "g2": 3110400,
+   "g2w": 3124800
+  },
+  "kind": "16 2D",
+  "fast": 2951790,
+  "mode": 3,
+  "max": 2891179,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "ckoirama_1.fits",
+  "bytes": 8395200,
+  "fpack": {
+   "rice": 3280320,
+   "ricew": 3260160,
+   "hcomp": 3133440,
+   "hcompw": 3087360,
+   "g1": 4386240,
+   "g2": 3110400,
+   "g2w": 3124800
+  },
+  "kind": "16 2D",
+  "fast": 2950755,
+  "mode": 3,
+  "max": 2890124,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "ctio09_cal.fits",
+  "bytes": 16778880,
+  "fpack": {
+   "g1": 13452480,
+   "g2": 11681280,
+   "g2w": 10762560
+  },
+  "kind": "-32 2D",
+  "fast": 10340414,
+  "mode": 2,
+  "max": 10340414,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "ddoti_0.fits",
+  "bytes": 76466880,
+  "fpack": {
+   "rice": 16522560,
+   "ricew": 16459200,
+   "hcomp": 16476480,
+   "hcompw": 15923520,
+   "g1": 22216320,
+   "g2": 17884800,
+   "g2w": 17274240
+  },
+  "kind": "16 2D",
+  "fast": 13158371,
+  "mode": 3,
+  "max": 12469572,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "deldel_0.fits",
+  "bytes": 10088640,
+  "fpack": {
+   "rice": 3000960,
+   "ricew": 2980800,
+   "hcomp": 2862720,
+   "hcompw": 2810880,
+   "g1": 3919680,
+   "g2": 3018240,
+   "g2w": 3021120
+  },
+  "kind": "16 2D",
+  "fast": 2580397,
+  "mode": 3,
+  "max": 2523284,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "deldel_1.fits",
+  "bytes": 10088640,
+  "fpack": {
+   "rice": 2989440,
+   "ricew": 2969280,
+   "hcomp": 2851200,
+   "hcompw": 2799360,
+   "g1": 3902400,
+   "g2": 3006720,
+   "g2w": 3006720
+  },
+  "kind": "16 2D",
+  "fast": 2569449,
+  "mode": 3,
+  "max": 2509656,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "dss_float.fits",
+  "bytes": 8994240,
+  "fpack": {
+   "rice": 6304320,
+   "ricew": 6281280,
+   "hcomp": 5541120,
+   "hcompw": 5417280,
+   "g1": 6402240,
+   "g2": 6917760,
+   "g2w": 5483520
+  },
+  "kind": "16 2D",
+  "fast": 6089844,
+  "mode": 3,
+  "max": 6000850,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "dss_horsehead.fits",
+  "bytes": 1650240,
+  "fpack": {
+   "rice": 1183680,
+   "ricew": 1177920,
+   "hcomp": 1172160,
+   "hcompw": 1154880,
+   "g1": 1463040,
+   "g2": 1465920,
+   "g2w": 1128960
+  },
+  "kind": "16 2D",
+  "fast": 1039570,
+  "mode": 3,
+  "max": 1019625,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "euve.fits",
+  "bytes": 4291200,
+  "fpack": {
+   "rice": 624960,
+   "ricew": 613440,
+   "hcomp": 659520,
+   "hcompw": 633600,
+   "g1": 878400,
+   "g2": 720000,
+   "g2w": 662400
+  },
+  "kind": "16 2D",
+  "fast": 578224,
+  "mode": 0,
+  "max": 578224,
+  "fpack_failed": {},
+  "best": "ricew"
+ },
+ {
+  "file": "hst_acs_raw.fits",
+  "bytes": 34344000,
+  "fpack": {
+   "rice": 16752960,
+   "ricew": 16712640,
+   "hcomp": 17593920,
+   "hcompw": 17095680,
+   "g1": 21340800,
+   "g2": 18043200,
+   "g2w": 17193600
+  },
+  "kind": "16 2D",
+  "fast": 19612301,
+  "mode": 0,
+  "max": 19612301,
+  "fpack_failed": {},
+  "best": "ricew"
+ },
+ {
+  "file": "hst_nicmos.fits",
+  "bytes": 1198080,
+  "fpack": {
+   "g1": 673920,
+   "g2": 636480,
+   "g2w": 538560
+  },
+  "kind": "-32 2D; 16 2D",
+  "fast": 533515,
+  "mode": 0,
+  "max": 533515,
+  "fpack_failed": {
+   "rice": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\hst_nicmos.fits\n  in HDU number 2\nIn",
+   "ricew": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\hst_nicmos.fits\n  in HDU number 2\nIn",
+   "hcomp": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\hst_nicmos.fits\n  in HDU number 2\nIn",
+   "hcompw": "fpack: Error processing file: C:\\Users\\daian\\Documents\\Projects\\FitsCompressor\\data\\public\\hst_nicmos.fits\n  in HDU number 2\nIn"
+  },
+  "best": "g2w"
+ },
+ {
+  "file": "hst_wfpc2.fits",
+  "bytes": 699840,
+  "fpack": {
+   "g1": 714240,
+   "g2": 696960,
+   "g2w": 601920
+  },
+  "kind": "-32 3D",
+  "fast": 562062,
+  "mode": 2,
+  "max": 562062,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "jwst_nircam_uncal.fits",
+  "bytes": 25220160,
+  "fpack": {
+   "rice": 20108160,
+   "ricew": 20044800,
+   "hcomp": 18601920,
+   "hcompw": 18434880,
+   "g1": 21962880,
+   "g2": 21720960,
+   "g2w": 19480320
+  },
+  "kind": "16 4D",
+  "fast": 21458439,
+  "mode": 0,
+  "max": 21458439,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "keck_lris.fits",
+  "bytes": 9221760,
+  "fpack": {
+   "rice": 5221440,
+   "ricew": 5212800,
+   "hcomp": 5480640,
+   "hcompw": 5351040,
+   "g1": 7551360,
+   "g2": 6511680,
+   "g2w": 5880960
+  },
+  "kind": "16 2D",
+  "fast": 4808513,
+  "mode": 3,
+  "max": 4766723,
+  "fpack_failed": {},
+  "best": "ricew"
+ },
+ {
+  "file": "leg_int_0.fits",
+  "bytes": 18097920,
+  "fpack": {
+   "rice": 7804800,
+   "ricew": 7761600,
+   "hcomp": 7597440,
+   "hcompw": 7502400,
+   "g1": 10872000,
+   "g2": 8530560,
+   "g2w": 8101440
+  },
+  "kind": "16 3D",
+  "fast": 9765211,
+  "mode": 0,
+  "max": 9765211,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_int_1.fits",
+  "bytes": 18097920,
+  "fpack": {
+   "rice": 6891840,
+   "ricew": 6848640,
+   "hcomp": 6675840,
+   "hcompw": 6549120,
+   "g1": 9604800,
+   "g2": 6998400,
+   "g2w": 6920640
+  },
+  "kind": "16 3D",
+  "fast": 8181124,
+  "mode": 0,
+  "max": 8181124,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_jkt_0.fits",
+  "bytes": 2531520,
+  "fpack": {
+   "rice": 910080,
+   "ricew": 898560,
+   "hcomp": 892800,
+   "hcompw": 869760,
+   "g1": 1376640,
+   "g2": 1296000,
+   "g2w": 1146240
+  },
+  "kind": "16 3D",
+  "fast": 1105161,
+  "mode": 0,
+  "max": 1105161,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_jkt_1.fits",
+  "bytes": 9233280,
+  "fpack": {
+   "rice": 3392640,
+   "ricew": 3381120,
+   "hcomp": 3291840,
+   "hcompw": 3231360,
+   "g1": 4910400,
+   "g2": 3720960,
+   "g2w": 3611520
+  },
+  "kind": "16 3D",
+  "fast": 4220852,
+  "mode": 0,
+  "max": 4220852,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_lco_0.fits",
+  "bytes": 13250880,
+  "fpack": {
+   "rice": 5088960,
+   "ricew": 5065920,
+   "hcomp": 5048640,
+   "hcompw": 4942080,
+   "g1": 7329600,
+   "g2": 6868800,
+   "g2w": 6373440
+  },
+  "kind": "16 3D",
+  "fast": 6346096,
+  "mode": 0,
+  "max": 6346096,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_lco_1.fits",
+  "bytes": 13250880,
+  "fpack": {
+   "rice": 4953600,
+   "ricew": 4930560,
+   "hcomp": 4867200,
+   "hcompw": 4772160,
+   "g1": 6635520,
+   "g2": 4803840,
+   "g2w": 4881600
+  },
+  "kind": "16 3D",
+  "fast": 5749236,
+  "mode": 0,
+  "max": 5749236,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_tjo_0.fits",
+  "bytes": 33557760,
+  "fpack": {
+   "rice": 12600000,
+   "ricew": 12556800,
+   "hcomp": 12078720,
+   "hcompw": 11908800,
+   "g1": 16701120,
+   "g2": 12116160,
+   "g2w": 12386880
+  },
+  "kind": "16 3D",
+  "fast": 14667399,
+  "mode": 0,
+  "max": 14667399,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_tjo_1.fits",
+  "bytes": 33557760,
+  "fpack": {
+   "rice": 12476160,
+   "ricew": 12435840,
+   "hcomp": 12098880,
+   "hcompw": 11888640,
+   "g1": 16868160,
+   "g2": 12381120,
+   "g2w": 12556800
+  },
+  "kind": "16 3D",
+  "fast": 14899144,
+  "mode": 0,
+  "max": 14899144,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_wht_0.fits",
+  "bytes": 2531520,
+  "fpack": {
+   "rice": 800640,
+   "ricew": 792000,
+   "hcomp": 766080,
+   "hcompw": 745920,
+   "g1": 1157760,
+   "g2": 858240,
+   "g2w": 823680
+  },
+  "kind": "16 3D",
+  "fast": 925672,
+  "mode": 0,
+  "max": 925672,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "leg_wht_1.fits",
+  "bytes": 10748160,
+  "fpack": {
+   "rice": 5230080,
+   "ricew": 5204160,
+   "hcomp": 5253120,
+   "hcompw": 5328000,
+   "g1": 7286400,
+   "g2": 6350400,
+   "g2w": 5817600
+  },
+  "kind": "16 3D",
+  "fast": 6919661,
+  "mode": 0,
+  "max": 6919661,
+  "fpack_failed": {},
+  "best": "ricew"
+ },
+ {
+  "file": "m105_rgb.fits",
+  "bytes": 12594240,
+  "fpack": {
+   "g1": 8254080,
+   "g2": 6609600,
+   "g2w": 5964480
+  },
+  "kind": "-32 3D",
+  "fast": 5569376,
+  "mode": 2,
+  "max": 5569376,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "msum_ccd_0.fits",
+  "bytes": 33670080,
+  "fpack": {
+   "rice": 12346560,
+   "ricew": 12300480,
+   "hcomp": 11747520,
+   "hcompw": 11577600,
+   "g1": 16162560,
+   "g2": 11787840,
+   "g2w": 12058560
+  },
+  "kind": "16 2D",
+  "fast": 11008911,
+  "mode": 3,
+  "max": 10775594,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "msum_ccd_1.fits",
+  "bytes": 33716160,
+  "fpack": {
+   "rice": 13230720,
+   "ricew": 13184640,
+   "hcomp": 12988800,
+   "hcompw": 12720960,
+   "g1": 17668800,
+   "g2": 12856320,
+   "g2w": 12974400
+  },
+  "kind": "16 2D",
+  "fast": 11972449,
+  "mode": 3,
+  "max": 11698678,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "msum_ccd_2.fits",
+  "bytes": 33670080,
+  "fpack": {
+   "rice": 21836160,
+   "ricew": 21804480,
+   "hcomp": 21277440,
+   "hcompw": 21003840,
+   "g1": 28209600,
+   "g2": 24960960,
+   "g2w": 23014080
+  },
+  "kind": "16 2D",
+  "fast": 20660298,
+  "mode": 3,
+  "max": 20497202,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "panoptes_dslr.fits",
+  "bytes": 23397120,
+  "fpack": {
+   "rice": 15022080,
+   "ricew": 14993280,
+   "hcomp": 13325760,
+   "hcompw": 13144320,
+   "g1": 15989760,
+   "g2": 14523840,
+   "g2w": 13227840
+  },
+  "kind": "16 2D",
+  "fast": 11309096,
+  "mode": 3,
+  "max": 11188537,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "sbig_m13.fits",
+  "bytes": 2900160,
+  "fpack": {
+   "rice": 1382400,
+   "ricew": 1370880,
+   "hcomp": 1356480,
+   "hcompw": 1333440,
+   "g1": 1903680,
+   "g2": 1811520,
+   "g2w": 1589760
+  },
+  "kind": "16 2D",
+  "fast": 1259110,
+  "mode": 3,
+  "max": 1233796,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "sbig_m13_stack.fits",
+  "bytes": 11586240,
+  "fpack": {
+   "g1": 3208320,
+   "g2": 2073600,
+   "g2w": 1782720
+  },
+  "kind": "-64 2D",
+  "fast": 2511163,
+  "mode": 0,
+  "max": 2511163,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "sdss_cube.fits",
+  "bytes": 12810240,
+  "fpack": {
+   "rice": 4377600,
+   "ricew": 4294080,
+   "hcomp": 4210560,
+   "hcompw": 4112640,
+   "g1": 6379200,
+   "g2": 4789440,
+   "g2w": 4541760
+  },
+  "kind": "16 4D",
+  "fast": 5028790,
+  "mode": 0,
+  "max": 5028790,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "simon_ir_0.fits",
+  "bytes": 4204800,
+  "fpack": {
+   "rice": 768960,
+   "ricew": 757440,
+   "hcomp": 768960,
+   "hcompw": 748800,
+   "g1": 1368000,
+   "g2": 979200,
+   "g2w": 915840
+  },
+  "kind": "32 2D",
+  "fast": 1079633,
+  "mode": 0,
+  "max": 1079633,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "simon_ir_1.fits",
+  "bytes": 4204800,
+  "fpack": {
+   "rice": 771840,
+   "ricew": 757440,
+   "hcomp": 768960,
+   "hcompw": 748800,
+   "g1": 1373760,
+   "g2": 996480,
+   "g2w": 930240
+  },
+  "kind": "32 2D",
+  "fast": 1082436,
+  "mode": 0,
+  "max": 1082436,
+  "fpack_failed": {},
+  "best": "hcompw"
+ },
+ {
+  "file": "spitzer.fits",
+  "bytes": 2113920,
+  "fpack": {
+   "g1": 1889280,
+   "g2": 1753920,
+   "g2w": 1664640
+  },
+  "kind": "-32 2D",
+  "fast": 1545131,
+  "mode": 2,
+  "max": 1545131,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "stellina_imx178_m23.fits",
+  "bytes": 12784320,
+  "fpack": {
+   "rice": 8985600,
+   "ricew": 8965440,
+   "hcomp": 8490240,
+   "hcompw": 8380800,
+   "g1": 9129600,
+   "g2": 8976960,
+   "g2w": 8225280
+  },
+  "kind": "16 2D",
+  "fast": 7792866,
+  "mode": 3,
+  "max": 5890040,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "stellina_imx178_m82.fits",
+  "bytes": 12784320,
+  "fpack": {
+   "rice": 8795520,
+   "ricew": 8772480,
+   "hcomp": 8369280,
+   "hcompw": 8274240,
+   "g1": 8928000,
+   "g2": 8735040,
+   "g2w": 8043840
+  },
+  "kind": "16 2D",
+  "fast": 7622733,
+  "mode": 3,
+  "max": 5716210,
+  "fpack_failed": {},
+  "best": "g2w"
+ },
+ {
+  "file": "steward_track.fits",
+  "bytes": 18682560,
+  "fpack": {
+   "rice": 7611840,
+   "ricew": 7580160,
+   "hcomp": 7346880,
+   "hcompw": 7223040,
+   "g1": 10117440,
+   "g2": 7295040,
+   "g2w": 7280640
+  },
+  "kind": "16 2D",
+  "fast": 6892725,
+  "mode": 3,
+  "max": 6782862,
+  "fpack_failed": {},
+  "best": "hcompw"
+ }
+]

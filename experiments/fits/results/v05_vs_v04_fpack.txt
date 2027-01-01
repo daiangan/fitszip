@@ -1,0 +1,21 @@
+lights/light_02  v0.4 6.060 v0.5 5.920 -2.3% | fpack 7.804 -24.1%
+lights/light_01  v0.4 6.052 v0.5 5.910 -2.3% | fpack 7.719 -23.4%
+lights/light_03  v0.4 6.005 v0.5 5.863 -2.4% | fpack 7.652 -23.4%
+darks/dark_01  v0.4 2.563 v0.5 2.534 -1.1% | fpack 3.478 -27.1%
+darks/dark_02  v0.4 2.880 v0.5 2.849 -1.1% | fpack 3.964 -28.1%
+lights/light_04  v0.4 6.336 v0.5 6.184 -2.4% | fpack 8.021 -22.9%
+darks/dark_03  v0.4 2.436 v0.5 2.411 -1.0% | fpack 3.328 -27.6%
+darks/dark_04  v0.4 3.597 v0.5 3.442 -4.3% | fpack 4.295 -19.9%
+darks/dark_05  v0.4 4.093 v0.5 3.896 -4.8% | fpack 4.795 -18.8%
+darks/dark_06  v0.4 4.367 v0.5 4.153 -4.9% | fpack 5.134 -19.1%
+flats/flat_01  v0.4 8.827 v0.5 8.701 -1.4% | fpack 10.489 -17.1%
+flats/flat_02  v0.4 8.724 v0.5 8.597 -1.5% | fpack 10.428 -17.6%
+biases/bias_01  v0.4 3.290 v0.5 3.176 -3.5% | fpack 3.889 -18.3%
+biases/bias_02  v0.4 2.098 v0.5 2.079 -0.9% | fpack 2.989 -30.5%
+biases/bias_03  v0.4 3.127 v0.5 3.028 -3.2% | fpack 3.858 -21.5%
+biases/bias_04  v0.4 3.247 v0.5 3.148 -3.1% | fpack 3.968 -20.7%
+mono/light1.fits                v0.4 5.134 v0.5 5.048 -1.7% | fpack 6.722 -24.9%
+mono/light4.fits                v0.4 4.693 v0.5 4.587 -2.3% | fpack 6.298 -27.2%
+mono/flat_L.fits                v0.4 9.170 v0.5 9.000 -1.9% | fpack 9.424 -4.5%
+arp316/CFA/Arp316_Session2_CFA  v0.4 6.365 v0.5 5.927 -6.9% | fpack 8.031 -26.2%
+20 files; user totals MB v0.4/v0.5/fpack [102.1, 99.5, 126.7] -2.5% -21.4%

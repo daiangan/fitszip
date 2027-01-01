@@ -1,0 +1,48 @@
+{
+ "name": "light_s2",
+ "shape": [
+  4016,
+  6016
+ ],
+ "raw": 48320512,
+ "dtype": "uint16",
+ "bayer": "RGGB",
+ "floor_bpp": 6.177,
+ "results": {
+  "fpack Rice": {
+   "bytes": 28719360,
+   "bpp": 9.51,
+   "sec": 0.3
+  },
+  "gzip -9 (archivo)": {
+   "bytes": 28357391,
+   "bpp": 9.39,
+   "sec": 2.6
+  },
+  "zstd 19 + shuffle": {
+   "bytes": 24106899,
+   "bpp": 7.982,
+   "sec": 25.6
+  },
+  "JPEG-LS (mosaico)": {
+   "bytes": 26148309,
+   "bpp": 8.658,
+   "sec": 1.1
+  },
+  "JPEG XL e7 (mosaico)": {
+   "bytes": 21960426,
+   "bpp": 7.272,
+   "sec": 11.3
+  },
+  "JPEG-LS (4 planos)": {
+   "bytes": 19811745,
+   "bpp": 6.56,
+   "sec": 1.1
+  },
+  "JPEG XL e7 (4 planos)": {
+   "bytes": 19077845,
+   "bpp": 6.317,
+   "sec": 16.7
+  }
+ }
+}

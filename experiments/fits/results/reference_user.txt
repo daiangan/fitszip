@@ -1,0 +1,7 @@
+light_04.fits sd 19.48
+  n= 1 r 0.102 saves 0.0076 bpp
+  n= 2 r 0.140 saves 0.0143 bpp
+  n= 3 r 0.166 saves 0.0201 bpp
+dark_06.fits sd 4.23
+  n= 1 r 0.290 saves 0.0635 bpp
+  n= 2 r 0.325 saves 0.0807 bpp

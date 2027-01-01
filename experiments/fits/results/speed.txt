@@ -1,0 +1,10 @@
+23.4 MB, 4 logical CPUs, best of 3
+fpack Rice                    17.40 MB  74.4%  comp   0.18s    130 MB/s  decomp  0.19s    121 MB/s
+fpack Hcompress               12.62 MB  54.0%  comp   0.48s     49 MB/s  decomp  0.58s     40 MB/s
+fpack GZIP2                   12.59 MB  53.8%  comp   0.58s     40 MB/s  decomp  0.23s    101 MB/s
+fitsq v0.4                     9.26 MB  39.6%  comp   1.10s     21 MB/s  decomp  0.50s     47 MB/s
+fitsq v0.5                     9.04 MB  38.6%  comp   2.10s     11 MB/s  decomp  1.40s     17 MB/s
+zstd 6 (1 thread)             12.21 MB  52.2%  comp   0.76s     31 MB/s  decomp  0.06s    415 MB/s
+zstd 19 (1 thread)            11.19 MB  47.8%  comp  23.03s      1 MB/s  decomp  0.08s    311 MB/s
+xz 6 (1 thread)               10.23 MB  43.7%  comp  24.04s      1 MB/s  decomp  0.64s     36 MB/s
+JPEG XL e7 planes (4 thr)      9.94 MB  42.5%  comp   6.95s      3 MB/s  decomp  0.56s     41 MB/s

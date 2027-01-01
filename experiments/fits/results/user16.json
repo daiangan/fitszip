@@ -1,0 +1,466 @@
+[
+ {
+  "file": "user\\lights\\light_01.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.03,
+  "t_d": 0.61,
+  "fitsq": 8.078,
+  "rice": 11.175,
+  "hcomp": 8.109,
+  "gzip2": 7.605,
+  "gcd": 1,
+  "jls_prep": 8.26,
+  "jxl7_prep": 6.52,
+  "vs_best_fpack_%": 6.2,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\lights\\light_02.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.0,
+  "t_d": 0.84,
+  "fitsq": 8.081,
+  "rice": 11.222,
+  "hcomp": 8.168,
+  "gzip2": 7.688,
+  "gcd": 1,
+  "jls_prep": 8.274,
+  "jxl7_prep": 6.527,
+  "vs_best_fpack_%": 5.1,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\lights\\light_03.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.24,
+  "t_d": 0.82,
+  "fitsq": 8.032,
+  "rice": 11.135,
+  "hcomp": 8.117,
+  "gzip2": 7.502,
+  "gcd": 1,
+  "jls_prep": 8.207,
+  "jxl7_prep": 6.46,
+  "vs_best_fpack_%": 7.1,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\lights\\light_04.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "LIGHT",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 3.03,
+  "t_d": 1.03,
+  "fitsq": 8.362,
+  "rice": 11.898,
+  "hcomp": 8.631,
+  "gzip2": 7.961,
+  "gcd": 1,
+  "jls_prep": 8.55,
+  "jxl7_prep": 6.802,
+  "vs_best_fpack_%": 5.0,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_01.fits",
+  "camera": "ATR585C",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.51,
+  "t_d": 0.45,
+  "fitsq": 5.015,
+  "rice": 7.325,
+  "hcomp": 4.372,
+  "gzip2": 3.489,
+  "gcd": 1,
+  "jls_prep": 6.871,
+  "jxl7_prep": 3.024,
+  "vs_best_fpack_%": 43.7,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_02.fits",
+  "camera": "ATR585C",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.52,
+  "t_d": 0.51,
+  "fitsq": 5.429,
+  "rice": 7.675,
+  "hcomp": 4.786,
+  "gzip2": 3.942,
+  "gcd": 1,
+  "jls_prep": 7.241,
+  "jxl7_prep": 3.443,
+  "vs_best_fpack_%": 37.7,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_03.fits",
+  "camera": "ATR585C",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.47,
+  "t_d": 0.43,
+  "fitsq": 4.759,
+  "rice": 7.192,
+  "hcomp": 4.2,
+  "gzip2": 3.333,
+  "gcd": 1,
+  "jls_prep": 6.751,
+  "jxl7_prep": 2.855,
+  "vs_best_fpack_%": 42.8,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_04.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.75,
+  "t_d": 0.6,
+  "fitsq": 4.824,
+  "rice": 6.238,
+  "hcomp": 5.221,
+  "gzip2": 4.378,
+  "gcd": 1,
+  "jls_prep": 5.878,
+  "jxl7_prep": 3.949,
+  "vs_best_fpack_%": 10.2,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_05.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.84,
+  "t_d": 0.66,
+  "fitsq": 5.545,
+  "rice": 6.766,
+  "hcomp": 5.92,
+  "gzip2": 4.827,
+  "gcd": 1,
+  "jls_prep": 6.408,
+  "jxl7_prep": 4.612,
+  "vs_best_fpack_%": 14.9,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\darks\\dark_06.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "DARK",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.93,
+  "t_d": 0.61,
+  "fitsq": 5.969,
+  "rice": 7.063,
+  "hcomp": 6.242,
+  "gzip2": 5.097,
+  "gcd": 1,
+  "jls_prep": 6.747,
+  "jxl7_prep": 4.948,
+  "vs_best_fpack_%": 17.1,
+  "low2bits_%": [
+   99.99,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\flats\\flat_01.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "FLAT",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.21,
+  "t_d": 0.79,
+  "fitsq": 8.827,
+  "rice": 16.15,
+  "hcomp": 11.394,
+  "gzip2": 11.535,
+  "gcd": 4,
+  "jls_prep": 9.0,
+  "jxl7_prep": 9.225,
+  "vs_best_fpack_%": -22.5,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\flats\\flat_02.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "FLAT",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 2.4,
+  "t_d": 0.85,
+  "fitsq": 10.732,
+  "rice": 16.15,
+  "hcomp": 11.813,
+  "gzip2": 11.445,
+  "gcd": 1,
+  "jls_prep": 11.047,
+  "jxl7_prep": 9.15,
+  "vs_best_fpack_%": -6.2,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_01.fits",
+  "camera": "ATR585C",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 0.91,
+  "t_d": 0.33,
+  "fitsq": 3.29,
+  "rice": 3.978,
+  "hcomp": 3.886,
+  "gzip2": 5.692,
+  "gcd": 1,
+  "jls_prep": 3.677,
+  "jxl7_prep": 3.469,
+  "vs_best_fpack_%": -15.3,
+  "low2bits_%": [
+   25.57,
+   25.07,
+   24.43,
+   24.93
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_02.fits",
+  "camera": "ATR585C",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.45,
+  "t_d": 0.42,
+  "fitsq": 4.142,
+  "rice": 6.853,
+  "hcomp": 3.747,
+  "gzip2": 2.936,
+  "gcd": 1,
+  "jls_prep": 6.347,
+  "jxl7_prep": 2.4,
+  "vs_best_fpack_%": 41.1,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_03.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.69,
+  "t_d": 0.53,
+  "fitsq": 3.127,
+  "rice": 5.782,
+  "hcomp": 4.516,
+  "gzip2": 3.934,
+  "gcd": 4,
+  "jls_prep": 3.492,
+  "jxl7_prep": 3.288,
+  "vs_best_fpack_%": -20.5,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "user\\biases\\bias_04.fits",
+  "camera": "SVBONY SV405CC",
+  "type": "BIAS",
+  "ok": {
+   "fitsq": true,
+   "rice": true,
+   "hcomp": true,
+   "gzip2": true,
+   "jls": true,
+   "jxl": true
+  },
+  "t_c+verify": 1.59,
+  "t_d": 0.45,
+  "fitsq": 3.247,
+  "rice": 5.895,
+  "hcomp": 4.646,
+  "gzip2": 4.051,
+  "gcd": 4,
+  "jls_prep": 3.612,
+  "jxl7_prep": 3.415,
+  "vs_best_fpack_%": -19.8,
+  "low2bits_%": [
+   100.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+]
