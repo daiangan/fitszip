@@ -4,6 +4,58 @@ Lossless compressor for FITS files, written in Rust. It gives back exactly the o
 
 It works with files from any camera or telescope: raw frames, calibration frames, stacks, edited images, spectra, cubes and multi-extension files, with 8, 16, 32 and 64-bit integers and 32 and 64-bit floating-point numbers.
 
+## Install
+
+**Ready-made program.** Download the file for your system from the [latest release](https://github.com/daiangan/fitszip/releases/latest) and unpack it. It holds one program that both compresses and decompresses; nothing else is needed.
+
+| System | File |
+|---|---|
+| Windows | [fitszip-windows-x64.zip](https://github.com/daiangan/fitszip/releases/latest/download/fitszip-windows-x64.zip) |
+| macOS (Apple silicon and Intel) | [fitszip-macos-universal.tar.gz](https://github.com/daiangan/fitszip/releases/latest/download/fitszip-macos-universal.tar.gz) |
+| Linux, x86-64 | [fitszip-linux-x64.tar.gz](https://github.com/daiangan/fitszip/releases/latest/download/fitszip-linux-x64.tar.gz) |
+| Linux, ARM64 | [fitszip-linux-arm64.tar.gz](https://github.com/daiangan/fitszip/releases/latest/download/fitszip-linux-arm64.tar.gz) |
+
+It is a command-line program: open a terminal in the folder where you unpacked it, and write `.\fitszip` (Windows) or `./fitszip` (macOS, Linux) instead of `fitszip` in the examples below, or put it in a folder of your `PATH`. The programs are not signed, so the system may warn about them. On macOS, `xattr -d com.apple.quarantine fitszip` removes the block. `SHA256SUMS`, in the same release, lets you check the download.
+
+**With Rust.** If you have [Rust](https://rustup.rs) 1.88 or later, this builds and installs the program, ready to use from any folder:
+
+```
+cargo install --locked --git https://github.com/daiangan/fitszip
+```
+
+## Use
+
+```
+fitszip c image.fits               # compress: writes image.fits.fzip
+fitszip d image.fits.fzip          # decompress: writes image.fits
+fitszip v image.fits.fzip          # check a file without writing anything
+fitszip c --max image.fits         # smaller, up to 3 times slower
+```
+
+Compressing always decompresses the result and compares it with the original before writing it. fitszip never deletes the original, and does not overwrite a file unless you give its name as the output.
+
+A whole folder, in Windows PowerShell:
+
+```powershell
+Get-ChildItem *.fits | ForEach-Object { fitszip c $_.FullName }      # compress
+Get-ChildItem *.fzip | ForEach-Object { fitszip d $_.FullName }      # decompress
+```
+
+The same in macOS and Linux:
+
+```sh
+for f in *.fits; do fitszip c "$f"; done      # compress
+for f in *.fzip; do fitszip d "$f"; done      # decompress
+```
+
+Use `*.fit` if your files end that way. Before deleting any original, `fitszip v` on the compressed files is a good idea.
+
+**Without fitszip.** [docs/reference_decoder.py](docs/reference_decoder.py) decompresses with only Python and NumPy. It is a last resort: a frame of 12 megapixels takes about 3 minutes.
+
+```
+python reference_decoder.py image.fits.fzip image.fits
+```
+
 ## Results
 
 Compared with the smallest lossless output of the real `fpack` 1.7.0 for each file, among Rice, Hcompress and GZIP, by tiles and with the whole image as one tile (the default of fpack gives larger files):
@@ -20,26 +72,17 @@ The price is time. A raw frame of 20 megapixels takes 2.6 s to compress and 1.7 
 
 On images that are mostly exact repetitions, such as some processed maps or scans of photographic plates, general compressors like xz or bzip2 can do better.
 
-On images that are mostly exact repetitions, such as some processed maps or scans of photographic plates, general compressors like xz or bzip2 can do better.
-
 The measurements, including the failed experiments, are in [docs/LOG.md](docs/LOG.md) (in Spanish).
-
-## Command line
-
-```
-cargo install --git https://github.com/daiangan/fitszip
-
-fitszip c image.fits               # writes image.fits.fzip
-fitszip c --max image.fits         # smaller, up to 3 times slower
-fitszip d image.fits.fzip          # writes image.fits
-fitszip v *.fzip                   # checks files without writing anything
-```
-
-Compressing always decompresses the result and compares it with the original before writing it. fitszip never deletes the original.
 
 ## Library
 
+```toml
+[dependencies]
+fitszip = { git = "https://github.com/daiangan/fitszip", tag = "v1.0.0" }
+```
+
 ```rust
+let file = std::fs::read("image.fits")?;
 let packed = fitszip::compress(&file, fitszip::Level::Fast);
 let file = fitszip::decompress(&packed)?;
 ```

@@ -1,0 +1,71 @@
+name: release
+# Builds the downloadable programs. They are published only when a version tag is pushed; on main, this file is just tested.
+on:
+  push:
+    tags: ["v*"]
+    branches: [main]
+    paths: [".github/workflows/release.yml"]
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { os: windows-latest, name: windows-x64, targets: x86_64-pc-windows-msvc }
+          - { os: macos-latest, name: macos-universal, targets: aarch64-apple-darwin x86_64-apple-darwin }
+          - { os: ubuntu-latest, name: linux-x64, targets: x86_64-unknown-linux-musl }
+          - { os: ubuntu-24.04-arm, name: linux-arm64, targets: aarch64-unknown-linux-musl }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run: { shell: bash }
+    env:
+      # No Visual C++ runtime needed on Windows
+      CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS: -C target-feature=+crt-static
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag and crate version agree
+        if: github.ref_type == 'tag'
+        run: grep -qx "version = \"${GITHUB_REF_NAME#v}\"" Cargo.toml
+      - name: Build
+        run: |
+          rustup target add ${{ matrix.targets }}
+          for t in ${{ matrix.targets }}; do cargo build --release --locked --bin fitszip --target $t; done
+          mkdir -p dist/fitszip
+          case "$RUNNER_OS" in
+            Windows) cp target/*/release/fitszip.exe dist/fitszip/ ;;
+            macOS) lipo -create -output dist/fitszip/fitszip target/*-apple-darwin/release/fitszip ;;
+            *) cp target/*/release/fitszip dist/fitszip/ ;;
+          esac
+          cp README.md LICENSE CHANGELOG.md dist/fitszip/
+      - name: Test the program that will be published
+        run: |
+          PY=$(command -v python3 || command -v python)
+          case "$RUNNER_OS" in
+            Windows) $PY tests/check_binary.py dist/fitszip/fitszip.exe ;;
+            macOS) for a in arm64 x86_64; do $PY tests/check_binary.py arch -$a dist/fitszip/fitszip; done ;;
+            *) $PY tests/check_binary.py dist/fitszip/fitszip ;;
+          esac
+      - name: Pack
+        run: |
+          cd dist
+          if [ "$RUNNER_OS" = Windows ]; then 7z a fitszip-${{ matrix.name }}.zip ./fitszip/*; else tar -czf fitszip-${{ matrix.name }}.tar.gz -C fitszip .; fi
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ matrix.name }}", path: dist/fitszip-*, if-no-files-found: error }
+  publish:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: dist, merge-multiple: true }
+      - name: Publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          (cd dist && sha256sum fitszip-* > SHA256SUMS && cat SHA256SUMS)
+          awk -v v="## ${GITHUB_REF_NAME#v}" '$0==v{p=1;next} /^## /{p=0} p' CHANGELOG.md > notes.md
+          cat .github/release_notes.md >> notes.md
+          gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "fitszip ${GITHUB_REF_NAME#v}" --notes-file notes.md
