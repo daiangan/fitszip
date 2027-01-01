@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+- `fitszip-gui`, a program with a window for Windows: add files or a folder, compress or decompress them, with no terminal. In English and Spanish.
+- The format, the sizes and the library are those of 1.0.0. Files of both versions are interchangeable.
+
 ## 1.0.0
 
 First public release, under a new name: releases 0.1 to 0.7 were called fitsq. Output is the same as that of 0.7, byte for byte.

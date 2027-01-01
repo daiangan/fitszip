@@ -12,7 +12,7 @@ jobs:
     strategy:
       matrix:
         include:
-          - { os: windows-latest, name: windows-x64, targets: x86_64-pc-windows-msvc }
+          - { os: windows-latest, name: windows-x64, targets: x86_64-pc-windows-msvc, options: --features gui }
           - { os: macos-latest, name: macos-universal, targets: aarch64-apple-darwin x86_64-apple-darwin }
           - { os: ubuntu-latest, name: linux-x64, targets: x86_64-unknown-linux-musl }
           - { os: ubuntu-24.04-arm, name: linux-arm64, targets: aarch64-unknown-linux-musl }
@@ -30,14 +30,16 @@ jobs:
       - name: Build
         run: |
           rustup target add ${{ matrix.targets }}
-          for t in ${{ matrix.targets }}; do cargo build --release --locked --bin fitszip --target $t; done
+          for t in ${{ matrix.targets }}; do cargo build --release --locked ${{ matrix.options }} --target $t; done
           mkdir -p dist/fitszip
           case "$RUNNER_OS" in
-            Windows) cp target/*/release/fitszip.exe dist/fitszip/ ;;
+            Windows) cp target/*/release/fitszip.exe target/*/release/fitszip-gui.exe dist/fitszip/ ;;
             macOS) lipo -create -output dist/fitszip/fitszip target/*-apple-darwin/release/fitszip ;;
             *) cp target/*/release/fitszip dist/fitszip/ ;;
           esac
           cp README.md LICENSE CHANGELOG.md dist/fitszip/
+          PY=$(command -v python3 || command -v python)
+          for t in ${{ matrix.targets }}; do $PY .github/licenses.py $t dist/fitszip/THIRD_PARTY_LICENSES.txt ${{ matrix.options }}; done
       - name: Test the program that will be published
         run: |
           PY=$(command -v python3 || command -v python)

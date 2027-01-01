@@ -6,7 +6,7 @@ It works with files from any camera or telescope: raw frames, calibration frames
 
 ## Install
 
-**Ready-made program.** Download the file for your system from the [latest release](https://github.com/daiangan/fitszip/releases/latest) and unpack it. It holds one program that both compresses and decompresses; nothing else is needed.
+**Ready-made program.** Download the file for your system from the [latest release](https://github.com/daiangan/fitszip/releases/latest) and unpack it. Nothing else is needed. In Windows it holds two programs: `fitszip-gui.exe`, with a window, and `fitszip.exe`, for the command line. In macOS and Linux, only the latter.
 
 | System | File |
 |---|---|
@@ -15,7 +15,7 @@ It works with files from any camera or telescope: raw frames, calibration frames
 | Linux, x86-64 | [fitszip-linux-x64.tar.gz](https://github.com/daiangan/fitszip/releases/latest/download/fitszip-linux-x64.tar.gz) |
 | Linux, ARM64 | [fitszip-linux-arm64.tar.gz](https://github.com/daiangan/fitszip/releases/latest/download/fitszip-linux-arm64.tar.gz) |
 
-It is a command-line program: open a terminal in the folder where you unpacked it, and write `.\fitszip` (Windows) or `./fitszip` (macOS, Linux) instead of `fitszip` in the examples below, or put it in a folder of your `PATH`. The programs are not signed, so the system may warn about them. On macOS, `xattr -d com.apple.quarantine fitszip` removes the block. `SHA256SUMS`, in the same release, lets you check the download.
+To use the command-line program, open a terminal in the folder where you unpacked it, and write `.\fitszip` (Windows) or `./fitszip` (macOS, Linux) instead of `fitszip` in the examples below, or put it in a folder of your `PATH`. The programs are not signed, so the system may warn about them. On macOS, `xattr -d com.apple.quarantine fitszip` removes the block. `SHA256SUMS`, in the same release, lets you check the download.
 
 **With Rust.** If you have [Rust](https://rustup.rs) 1.88 or later, this builds and installs the program, ready to use from any folder:
 
@@ -23,9 +23,25 @@ It is a command-line program: open a terminal in the folder where you unpacked i
 cargo install --locked --git https://github.com/daiangan/fitszip
 ```
 
-Either way, `fitszip --version` shows whether it works.
+Either way, `fitszip --version` shows whether it works. Add `--features gui` to that command to install the program with a window too; it needs Rust 1.95, and has only been tested in Windows.
 
-## Use
+## Use, with a window
+
+![The window of fitszip](docs/window.png)
+
+1. Open `fitszip-gui.exe`. If Windows says that it protected your PC, it is because the program is not signed: choose *More info* and *Run anyway*.
+2. Drop files or a folder on the window, or choose them with the buttons. FITS files go to *Compress* and `.fzip` files to *Decompress*; subfolders are included.
+3. Choose where to save the results, and press the blue button.
+
+- Every result is checked before it is saved. Your files are never deleted.
+- If a result already exists, fitszip asks whether to skip it, save it with another name or replace it.
+- A damaged file is marked in red, with the reason, and the rest go on.
+- *Cancel* lets the current file finish.
+- In another folder, the results keep the subfolders of the folder you added.
+
+The window is in Spanish if Windows is, and in English otherwise. A FITS file that is itself compressed with gzip is kept as it is, unlike in the command line.
+
+## Use, in the command line
 
 ```
 fitszip c image.fits               # compress: writes image.fits.fzip
@@ -100,7 +116,7 @@ The measurements, including the failed experiments, are in [docs/LOG.md](docs/LO
 
 ```toml
 [dependencies]
-fitszip = { git = "https://github.com/daiangan/fitszip", tag = "v1.0.0" }
+fitszip = { git = "https://github.com/daiangan/fitszip", tag = "v1.1.0" }
 ```
 
 ```rust
@@ -128,8 +144,8 @@ Most of a raw frame is noise, and noise cannot be compressed. That limit is clos
 
 ## Tests
 
-`cargo test --release` covers every data type, damaged and hostile input, and files written by earlier releases. `python tests/golden/check_reference.py` runs the second decoder.
+`cargo test --release` covers every data type, damaged and hostile input, and files written by earlier releases. `python tests/golden/check_reference.py` runs the second decoder. `cargo test --release --features gui --bin fitszip-gui` tests what the window does with files.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). The downloads include the licences of the libraries they contain, in `THIRD_PARTY_LICENSES.txt`.

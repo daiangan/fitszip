@@ -1,8 +1,9 @@
 [package]
 name = "fitszip"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 rust-version = "1.88"
+default-run = "fitszip"
 authors = ["Daian Gan"]
 description = "Lossless compressor for FITS files that beats fpack on raw camera frames and processed images"
 license = "MIT"
@@ -10,15 +11,32 @@ repository = "https://github.com/daiangan/fitszip"
 readme = "README.md"
 keywords = ["fits", "astronomy", "compression", "lossless", "astrophotography"]
 categories = ["compression", "science", "command-line-utilities"]
-include = ["/src", "/tests", "/docs/FORMAT.md", "/README.md", "/LICENSE", "/CHANGELOG.md"]
+include = ["/src", "/build.rs", "/assets", "/tests", "/docs/FORMAT.md", "/README.md", "/LICENSE", "/CHANGELOG.md"]
 
 [features]
 # Opens the coders to the experiments in experiments/rust. Not part of the public interface.
 internals = []
+# The program with a window, fitszip-gui. The library and the command line need none of this.
+gui = ["dep:eframe", "dep:rfd", "dep:sys-locale", "dep:winresource"]
 
 [dependencies]
 flate2 = "1"
 sha2 = "0.10"
+eframe = { version = "0.38", optional = true, default-features = false, features = ["accesskit", "default_fonts", "glow", "wayland", "x11"] }
+rfd = { version = "0.18", optional = true }
+sys-locale = { version = "0.3", optional = true }
+
+[build-dependencies]
+winresource = { version = "0.1", optional = true }
+
+[[bin]]
+name = "fitszip"
+path = "src/main.rs"
+
+[[bin]]
+name = "fitszip-gui"
+path = "src/gui/main.rs"
+required-features = ["gui"]
 
 [profile.release]
 opt-level = 3
