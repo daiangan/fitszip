@@ -553,3 +553,9 @@ Mismos resultados de los 101 archivos públicos, comparados con el tamaño origi
 **Apilados y editados del autor con la 1.2.0** (`user_savings.py`, `results/user_float_v12.json`, float32, round trip comprobado con SHA-256): apilados 37,8, 35,8, 40,4 y 35,3 %; editados 44,4 y 46,4 %. Mejor modo sin pérdida de fpack: de 31,0 a 36,2 %. El nivel máximo no cambia nada en float32.
 
 **Ejemplo de una noche** (cámara de 11,7 MP, media de 11 tomas medidas por un número supuesto de tomas: 100 lights, 30 darks, 30 flats, 50 bias): 4,91 GB → 1,69 GB (-65,7 %); fpack, 2,09 GB. Archivos no públicos.
+
+## 31. Revisión del paper (2027-01-02)
+- **Corrección de la sección 25 (Canon):** los 713 códigos de 2849 de PANOPTES son los usados, todos múltiplos de 4: es un factor común, no huecos. El paper lo presentaba como ejemplo de códigos que faltan. En la Nikon D7200 faltan entre el 20 y el 30 % de los códigos de cada color (dos fotos, códigos con vecinos frecuentes); en la Stellina, la mitad del total.
+- **PLIO** (`fpack_plio.py`, `results/fpack_plio.json`): el único modo de fpack sin medir. Copia exacta en 54 de los 62 archivos de enteros; nunca es el mejor (como poco, un 37 % más que el mejor de los otros). Las cifras no cambian.
+- **Fuera de la comparación:** 15 de 116 archivos: 13 sin copia exacta con ningún modo de fpack, `chiron` (solo tablas) y `fluorescence` (no es un FITS válido). La ablación usa 102 porque incluye `chiron`.
+- Bibliografía comprobada en Crossref y arXiv: corregidas las páginas de Pence 2010 (1065-1076) y el año de la convención de mosaicos (2012), y completados tres registros.

@@ -1,0 +1,684 @@
+[
+ {
+  "file": "public/2mass_j.fits",
+  "best": 622080,
+  "fast": 550198,
+  "max": 530391,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "public/alfosc_light.fits",
+  "best": 4991040,
+  "fast": 4817003,
+  "max": 4732603,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "public/bw3_tar_0.fits",
+  "best": 648000,
+  "fast": 476088,
+  "max": 440394,
+  "plio": {
+   "plio": 3222720,
+   "pliow": 3196800
+  },
+  "failed": []
+ },
+ {
+  "file": "public/ckoirama_0.fits",
+  "best": 3087360,
+  "fast": 2954184,
+  "max": 2891174,
+  "plio": {
+   "plio": 8438400,
+   "pliow": 8392320
+  },
+  "failed": []
+ },
+ {
+  "file": "public/ckoirama_1.fits",
+  "best": 3087360,
+  "fast": 2953021,
+  "max": 2890120,
+  "plio": {
+   "plio": 8438400,
+   "pliow": 8392320
+  },
+  "failed": []
+ },
+ {
+  "file": "public/ddoti_0.fits",
+  "best": 15923520,
+  "fast": 13052952,
+  "max": 12469569,
+  "plio": {
+   "plio": 72696960,
+   "pliow": 72558720
+  },
+  "failed": []
+ },
+ {
+  "file": "public/deldel_0.fits",
+  "best": 2810880,
+  "fast": 2582844,
+  "max": 2523277,
+  "plio": {
+   "plio": 10071360,
+   "pliow": 10031040
+  },
+  "failed": []
+ },
+ {
+  "file": "public/deldel_1.fits",
+  "best": 2799360,
+  "fast": 2570031,
+  "max": 2509649,
+  "plio": {
+   "plio": 10068480,
+   "pliow": 10028160
+  },
+  "failed": []
+ },
+ {
+  "file": "public/dss_float.fits",
+  "best": 5417280,
+  "fast": 5234663,
+  "max": 5234663,
+  "plio": {
+   "plio": 8648640,
+   "pliow": 8593920
+  },
+  "failed": []
+ },
+ {
+  "file": "public/dss_horsehead.fits",
+  "best": 1128960,
+  "fast": 1030298,
+  "max": 1013926,
+  "plio": {
+   "plio": 1635840,
+   "pliow": 1615680
+  },
+  "failed": []
+ },
+ {
+  "file": "public/euve.fits",
+  "best": 613440,
+  "fast": 392769,
+  "max": 352936,
+  "plio": {
+   "plio": 2064960,
+   "pliow": 2033280
+  },
+  "failed": []
+ },
+ {
+  "file": "public/hst_acs_raw.fits",
+  "best": 16712640,
+  "fast": 14912902,
+  "max": 14533964,
+  "plio": {
+   "plio": 34536960,
+   "pliow": 34444800
+  },
+  "failed": []
+ },
+ {
+  "file": "public/jwst_nircam_uncal.fits",
+  "best": 18434880,
+  "fast": 11449914,
+  "max": 11449914,
+  "plio": {
+   "plio": 25413120,
+   "pliow": 25254720
+  },
+  "failed": []
+ },
+ {
+  "file": "public/keck_lris.fits",
+  "best": 5212800,
+  "fast": 4821010,
+  "max": 4766728,
+  "plio": {
+   "plio": 9270720,
+   "pliow": 9224640
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_int_0.fits",
+  "best": 7502400,
+  "fast": 7173575,
+  "max": 7083005,
+  "plio": {
+   "plio": 18175680,
+   "pliow": 18083520
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_int_1.fits",
+  "best": 6549120,
+  "fast": 6291144,
+  "max": 6062896,
+  "plio": {
+   "plio": 18175680,
+   "pliow": 18083520
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_jkt_0.fits",
+  "best": 869760,
+  "fast": 793922,
+  "max": 776508,
+  "plio": {
+   "plio": 2551680,
+   "pliow": 2525760
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_jkt_1.fits",
+  "best": 3231360,
+  "fast": 3062140,
+  "max": 2993992,
+  "plio": {
+   "plio": 9270720,
+   "pliow": 9221760
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_lco_0.fits",
+  "best": 4942080,
+  "fast": 4699965,
+  "max": 4569487,
+  "plio": {
+   "plio": 13288320,
+   "pliow": 13242240
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_lco_1.fits",
+  "best": 4772160,
+  "fast": 4470989,
+  "max": 4382451,
+  "plio": {
+   "plio": 13285440,
+   "pliow": 13239360
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_tjo_0.fits",
+  "best": 11908800,
+  "fast": 11481142,
+  "max": 11160009,
+  "plio": {
+   "plio": 33615360,
+   "pliow": 33526080
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_tjo_1.fits",
+  "best": 11888640,
+  "fast": 11508407,
+  "max": 11147577,
+  "plio": {
+   "plio": 33618240,
+   "pliow": 33528960
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_wht_0.fits",
+  "best": 745920,
+  "fast": 711279,
+  "max": 674621,
+  "plio": {
+   "plio": 2545920,
+   "pliow": 2522880
+  },
+  "failed": []
+ },
+ {
+  "file": "public/leg_wht_1.fits",
+  "best": 5204160,
+  "fast": 4811090,
+  "max": 4739018,
+  "plio": {
+   "plio": 10791360,
+   "pliow": 10736640
+  },
+  "failed": []
+ },
+ {
+  "file": "public/msum_ccd_0.fits",
+  "best": 11577600,
+  "fast": 11014622,
+  "max": 10775588,
+  "plio": {
+   "plio": 33719040,
+   "pliow": 33629760
+  },
+  "failed": []
+ },
+ {
+  "file": "public/msum_ccd_1.fits",
+  "best": 12720960,
+  "fast": 11990157,
+  "max": 11698673,
+  "plio": {
+   "plio": 33785280,
+   "pliow": 33693120
+  },
+  "failed": []
+ },
+ {
+  "file": "public/msum_ccd_2.fits",
+  "best": 21003840,
+  "fast": 20677807,
+  "max": 20497196,
+  "plio": {
+   "plio": 33834240,
+   "pliow": 33744960
+  },
+  "failed": []
+ },
+ {
+  "file": "public/panoptes_dslr.fits",
+  "best": 13144320,
+  "fast": 11327190,
+  "max": 11188537,
+  "plio": {
+   "plio": 23497920,
+   "pliow": 23425920
+  },
+  "failed": []
+ },
+ {
+  "file": "public/sbig_m13.fits",
+  "best": 1333440,
+  "fast": 1259125,
+  "max": 1233795,
+  "plio": {
+   "plio": 2928960,
+   "pliow": 2905920
+  },
+  "failed": []
+ },
+ {
+  "file": "public/sdss_cube.fits",
+  "best": 4112640,
+  "fast": 3938775,
+  "max": 3751214,
+  "plio": {
+   "plio": 12957120,
+   "pliow": 12781440
+  },
+  "failed": []
+ },
+ {
+  "file": "public/simon_ir_0.fits",
+  "best": 748800,
+  "fast": 679673,
+  "max": 673514,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "public/simon_ir_1.fits",
+  "best": 748800,
+  "fast": 680188,
+  "max": 673440,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "public/stellina_imx178_m23.fits",
+  "best": 8225280,
+  "fast": 6016009,
+  "max": 5890037,
+  "plio": {
+   "plio": 12859200,
+   "pliow": 12813120
+  },
+  "failed": []
+ },
+ {
+  "file": "public/stellina_imx178_m82.fits",
+  "best": 8043840,
+  "fast": 5847610,
+  "max": 5716208,
+  "plio": {
+   "plio": 12850560,
+   "pliow": 12804480
+  },
+  "failed": []
+ },
+ {
+  "file": "public/steward_track.fits",
+  "best": 7223040,
+  "fast": 6902734,
+  "max": 6782857,
+  "plio": {
+   "plio": 18745920,
+   "pliow": 18679680
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/dipol2_0.fits",
+  "best": 178560,
+  "fast": 154191,
+  "max": 154191,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "holdout/dipol2_1.fits",
+  "best": 146880,
+  "fast": 123963,
+  "max": 119113,
+  "plio": {
+   "plio": 538560,
+   "pliow": 527040
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/eshel_0.fits",
+  "best": 7845120,
+  "fast": 7400508,
+  "max": 7207600,
+  "plio": {
+   "plio": 17026560,
+   "pliow": 16971840
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/eshel_1.fits",
+  "best": 7410240,
+  "fast": 7272107,
+  "max": 7039461,
+  "plio": {
+   "plio": 17035200,
+   "pliow": 16980480
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/meteor_nl.fits",
+  "best": 2793600,
+  "fast": 2559342,
+  "max": 2559342,
+  "plio": {
+   "plio": 9593280,
+   "pliow": 9538560
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/oukaimeden_0.fits",
+  "best": 19454400,
+  "fast": 18596591,
+  "max": 18256822,
+  "plio": {
+   "plio": 52248960,
+   "pliow": 52156800
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/oukaimeden_1.fits",
+  "best": 19517760,
+  "fast": 18674814,
+  "max": 18334067,
+  "plio": {
+   "plio": 52248960,
+   "pliow": 52156800
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/rips_0.fits",
+  "best": 809280,
+  "fast": 765079,
+  "max": 740833,
+  "plio": {
+   "plio": 2131200,
+   "pliow": 2108160
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/rips_1.fits",
+  "best": 792000,
+  "fast": 731573,
+  "max": 717573,
+  "plio": {
+   "plio": 2131200,
+   "pliow": 2108160
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/wasp74_0.fits",
+  "best": 10080000,
+  "fast": 7665769,
+  "max": 7588396,
+  "plio": {
+   "plio": 39447360,
+   "pliow": 39366720
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout/wasp74_1.fits",
+  "best": 10080000,
+  "fast": 7665199,
+  "max": 7588122,
+  "plio": {
+   "plio": 39447360,
+   "pliow": 39366720
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/aia_171.fits",
+  "best": 1264320,
+  "fast": 1162137,
+  "max": 1150001,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "holdout2/aia_94.fits",
+  "best": 734400,
+  "fast": 653220,
+  "max": 642634,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "holdout2/earthshine_0.fits",
+  "best": 10399680,
+  "fast": 9739563,
+  "max": 8911018,
+  "plio": {
+   "plio": 30260160,
+   "pliow": 30185280
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/earthshine_1.fits",
+  "best": 14523840,
+  "fast": 11819548,
+  "max": 10785607,
+  "plio": {
+   "plio": 59872320,
+   "pliow": 59771520
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/lco_floyds.fits",
+  "best": 616320,
+  "fast": 524627,
+  "max": 511067,
+  "plio": {
+   "plio": 2142720,
+   "pliow": 2134080
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/lco_muscat3.fits",
+  "best": 4417920,
+  "fast": 4284698,
+  "max": 4202749,
+  "plio": {
+   "plio": 8608320,
+   "pliow": 8562240
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/lco_muscat4.fits",
+  "best": 2854080,
+  "fast": 2699150,
+  "max": 2602853,
+  "plio": {
+   "plio": 8576640,
+   "pliow": 8533440
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/lco_qhy600.fits",
+  "best": 4299840,
+  "fast": 4057621,
+  "max": 3955764,
+  "plio": {
+   "plio": 11592000,
+   "pliow": 11537280
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/lco_sbig.fits",
+  "best": 5304960,
+  "fast": 5051462,
+  "max": 4956451,
+  "plio": {
+   "plio": 13314240,
+   "pliow": 13268160
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/lco_sinistro.fits",
+  "best": 9270720,
+  "fast": 8464001,
+  "max": 8242967,
+  "plio": {
+   "plio": 34205760,
+   "pliow": 34012800
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/neutron_ct.fits",
+  "best": 4118400,
+  "fast": 3798743,
+  "max": 3749803,
+  "plio": {
+   "plio": 8449920,
+   "pliow": 8403840
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/ps1_stack.fits",
+  "best": 67173120,
+  "fast": 65752125,
+  "max": 65101101,
+  "plio": {},
+  "failed": [
+   "plio",
+   "pliow"
+  ]
+ },
+ {
+  "file": "holdout2/root_oct_0.fits",
+  "best": 9362880,
+  "fast": 9004923,
+  "max": 9004923,
+  "plio": {
+   "plio": 18976320,
+   "pliow": 18336960
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/root_oct_1.fits",
+  "best": 13501440,
+  "fast": 11234106,
+  "max": 10907865,
+  "plio": {
+   "plio": 26853120,
+   "pliow": 26274240
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/yrs_aurora_0.fits",
+  "best": 227520,
+  "fast": 203602,
+  "max": 200822,
+  "plio": {
+   "plio": 544320,
+   "pliow": 535680
+  },
+  "failed": []
+ },
+ {
+  "file": "holdout2/yrs_aurora_1.fits",
+  "best": 227520,
+  "fast": 203226,
+  "max": 204239,
+  "plio": {
+   "plio": 544320,
+   "pliow": 532800
+  },
+  "failed": []
+ }
+]

@@ -35,7 +35,7 @@ Our contributions are:
 \end{itemize}
 
 \section{Related work}
-\citet{maireles2022} compared lossless compressors on integer and floating-point astronomical data and found that Rice and Hcompress are not the best: JPEG-LS \cite{jpegls} was for 16-bit integers and LZMA for floating point. The same group later proposed a lossless method for integer data \cite{maireles2023}. AstroCompress \cite{astrocompress} compares neural and classical methods on 16-bit images. In its tables JPEG~XL \cite{jpegxl} at maximum effort is the best classical method in most datasets; practical neural models beat it in some, and a diffusion model goes further, at a much higher cost.
+\citet{maireles2022} compared lossless compressors on integer and floating-point astronomical data and found that Rice and Hcompress are not the best: JPEG-LS \cite{jpegls} was for 16-bit integers and LZMA for floating point. The same group later proposed a lossless method for integer data \cite{maireles2023}. AstroCompress \cite{astrocompress} compares neural and classical methods on 16-bit images. In its tables JPEG~XL \cite{jpegxl} at maximum effort is the best classical method in every dataset; practical neural models beat it in some, and a diffusion model goes further, at a much higher cost.
 
 For floating-point images, \code{fpack} is normally used with quantisation, which is lossy \cite{pence2010float}. Its lossless option is GZIP on shuffled bytes. Lossless predictive coding of floating-point arrays is known in other fields \cite{lindstrom}.
 
@@ -47,7 +47,7 @@ The file is walked header by header. Every image is coded as a block; binary tab
 
 \paragraph{Common factor with exceptions.} Cameras of 12 or 14 bits often store their samples multiplied by 16 or 4. An exact greatest common divisor misses this when the camera corrects defective pixels after scaling, so that a few values are off the grid. We look for $v = c + gk$ that maximises the bits saved minus the cost of listing the exceptions, which may be up to 1\,\% of the pixels.
 
-\paragraph{Codes that never occur.} Digital gain leaves regular gaps in the histogram: in our data, a Nikon D7200 and a Canon camera, both converted to FITS, never produce about one of every four codes, and a Stellina telescope about half of them. A code is removed when it has zero counts although its neighbours are frequent, and the rest are renumbered in order. This is a local form of histogram packing \cite{packing}.
+\paragraph{Codes that never occur.} Digital gain leaves regular gaps in the histogram: in our data, the frames of a Nikon D7200 converted to FITS lack between a fifth and a third of the codes of each colour, and those of a Stellina telescope about half of all codes. A code is removed when it has zero counts although its neighbours are frequent, and the rest are renumbered in order. This is a local form of histogram packing \cite{packing}.
 
 \paragraph{Integers in disguise.} 32 and 64-bit integers are reduced to 16 bits with an offset, a shift and a list of exceptions. Floating-point images whose values are multiples of $2^{-e}$, $e\le 8$, or that have few distinct values, are coded as integers. 64-bit floats that are exactly 32-bit floats are coded as such.
 
@@ -72,13 +72,13 @@ Residuals are split into binary decisions: number of bits, leading bits and sign
 \paragraph{Fallback.} Processed images can repeat exact values that no noise model sees. Sixteen pieces of the image are deflated after byte shuffling, and if this looks competitive the whole image is, and the smaller result is kept.
 
 \subsection{Integrity and format}
-Every file stores a CRC-32 and the SHA-256 of the original. The program decompresses its own output and compares it before writing. The format is frozen and described byte by byte; a second decoder, written in Python from the description, reproduces all 70 reference files, written by releases 0.1 and 0.3 to 1.0 of the program. The decoder in Rust has no unsafe code, and was tested with damaged files and with random mutations behind a valid checksum.
+Every file stores a CRC-32 and the SHA-256 of the original. The program decompresses its own output and compares it before writing. The format is frozen and described byte by byte; a second decoder, written in Python by the same author from the description, reproduces all 70 reference files, written by releases 0.1 and 0.3 to 1.0 of the program. The decoder in Rust has no unsafe code, and was tested with damaged files and with random mutations behind a valid checksum.
 
 \section{Results}\label{sec:results}
 \subsection{Data and procedure}
 Three samples of public files were used. Sample~1 has raw and processed images from 16-bit cameras, HST, JWST and SDSS among others. Sample~2 was collected to validate the version designed with sample~1, and exposed five losses on processed floating-point images, which guided the next version. Sample~3 was fixed before measuring any of its files, and measured with frozen code: seven cameras of Las Cumbres Observatory, SDO/AIA, Hinode, ALMA, e-MERLIN, Herschel, MUSE, STIS, IRDIS and Pan-STARRS among others, plus three cases from outside astronomy (optical and neutron tomography, fluorescence). A later change, made for speed, altered the size of some files; both figures are given. The download scripts are in the repository.
 
-The reference is \code{fpack} 1.7.0 with CFITSIO 4.8.0. For each file we take the smallest output among Rice, Hcompress and GZIP\_2, each with the default tiles and with the whole image as one tile, and GZIP\_1. Only outputs that restore the same image data bit by bit count, which excludes the lossy modes for floating point. This is harder to beat than the default of \code{fpack}, which is Rice by rows. Files in which no mode of \code{fpack} gave a bit-exact copy, for example because the bit pattern of NaN changes, are left out of the comparison; fitszip restored all of them exactly. fitszip sizes are those of the complete file.
+The reference is \code{fpack} 1.7.0 with CFITSIO 4.8.0. For each file we take the smallest output among Rice, Hcompress and GZIP\_2, each with the default tiles and with the whole image as one tile, and GZIP\_1. Only outputs that restore the same image data bit by bit count, which excludes the lossy modes for floating point. This is harder to beat than the default of \code{fpack}, which is Rice by rows. PLIO, meant for masks, was tried later on the 62 integer files: it was never the best mode, and its smallest excess was 37\,\%. The samples have 116 files, and \NFiles{} enter the comparison. In 13 no mode of \code{fpack} gave a bit-exact copy, for example because the bit pattern of NaN changes; one has only tables, and one is not a valid FITS file (the fluorescence image). fitszip restored all 116 exactly. fitszip sizes are those of the complete file.
 
 \subsection{Space saved}\label{sec:saved}
 \begin{table}[t]\centering\small
@@ -159,7 +159,7 @@ Real images have no known entropy, so we built four of $2048\times2048$ pixels: 
 
 \subsection{What each part contributes}
 \begin{table}[t]\centering\small
-\caption{Change in total size when one part of the fast level is switched off, number of files that grow and shrink by more than 0.1\,\%, and change of the worst file. 102 files; the decoder is the same.}\label{tab:ablation}
+\caption{Change in total size when one part of the fast level is switched off, number of files that grow and shrink by more than 0.1\,\%, and change of the worst file. The \NFiles{} files of the comparison and the one that has only tables; the decoder is the same.}\label{tab:ablation}
 \begin{tabular}{lrrrr}\toprule
 Variant & Total (\%) & Grow & Shrink & Worst (\%)\\\midrule
 \rows{ablation}\bottomrule\end{tabular}\end{table}
@@ -179,7 +179,7 @@ fitszip is slower than \code{fpack} (Table~\ref{tab:speed}), by a factor of 1.5 
 
 \section{Ideas that failed}\label{sec:failed}
 \begin{itemize}
-\item \emph{Predicting a frame from another one.} The noise of two frames of the same camera correlates with $\rho\approx0.03$ to $0.3$, because of the fixed pattern of the sensor. One reference frame saves less than 0.01 bits per pixel in light frames. Averaging many would save more, especially in dark frames, but the file could then be opened only together with its reference.
+\item \emph{Predicting a frame from another one.} The noise of two frames of the same camera correlates with $\rho\approx0.03$ to $0.3$, because of the fixed pattern of the sensor. One reference frame saves less than 0.01 bits per pixel in a light frame and 0.06 in a dark frame. Averaging many would save more, especially in dark frames, but the file could then be opened only together with its reference.
 \item \emph{Predicting one Bayer colour from the others} saves at most 0.013 bits per pixel.
 \item \emph{More modelling.} A second adaptive prediction stage, parametric distributions in the mix, mixing weights chosen by energy and a final probability refinement save less than 0.4\,\% in total.
 \item \emph{A perfect estimate of the mean} would save only 0.002 to 0.06 bits per pixel in the raw frames where we could bound it.
@@ -198,7 +198,7 @@ These figures are ideal code lengths on parts of a few images, except the first,
 \end{itemize}
 
 \section{Conclusion}
-Most of a raw astronomical image is noise, and no lossless method will make it much smaller. What \code{fpack} leaves on the table is nevertheless worth having: on public files from many instruments, about a tenth of the space, at a few seconds per image. Against the uncompressed files, fitszip saves \SavedFast\,\% in total, although the figure changes greatly from one file to another. Part of it comes from better prediction and coding, which on synthetic noise get within 1\,\% of the limit, and part from noticing how cameras and programs waste bits, which matters in few files but a great deal in them. The clearest way forward is not better modelling of noise but a stronger method for processed images with exact repetitions, where general compressors still win.
+Most of a raw astronomical image is noise, and no lossless method will make it much smaller. What \code{fpack} leaves on the table is nevertheless worth having: on public files from many instruments, about a tenth of the space, at a few seconds per image. Against the uncompressed files, fitszip saves \SavedFast\,\% in total, although the figure changes greatly from one file to another. Part of the gain over \code{fpack} comes from better prediction and coding, which on synthetic noise get within 1\,\% of the limit, and part from noticing how cameras and programs waste bits, which matters in few files but a great deal in them. The clearest way forward is not better modelling of noise but a stronger method for processed images with exact repetitions, where general compressors still win.
 
 \section*{Availability}
 Source code, format specification, reference decoder, download scripts, raw results and the laboratory notebook, in Spanish, are at \url{https://github.com/daiangan/fitszip}. Ready-made programs for Windows, macOS and Linux can be downloaded there, and fitszip can also be used as a Rust library. The measurements are those of version 1.0.0, and later versions up to 1.2.0 use the same coder. The current version is free for noncommercial use, under the PolyForm Noncommercial License 1.0.0, and the reference decoder is under the MIT licence. This paper is under the Creative Commons Attribution 4.0 licence (CC BY 4.0).
