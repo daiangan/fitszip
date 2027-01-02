@@ -546,3 +546,10 @@ xz 6 (1 thread)               14.06 MB  34.8%  comp  65.09s      1 MB/s  decomp 
 bzip2 9 (1 thread)            13.83 MB  34.3%  comp   4.12s     10 MB/s  decomp  1.84s     22 MB/s
 JPEG XL e7 (4 thr)            13.77 MB  34.1%  comp   5.13s      8 MB/s  decomp  0.70s     58 MB/s
 ```
+
+## 30. Ahorro frente al FITS sin comprimir (2027-01-01)
+Mismos resultados de los 101 archivos públicos, comparados con el tamaño original (`paper/make_tables.py`): 1771,4 MB → 670,9 MB. fitszip ahorra el 62,1 % (rápido) y el 62,7 % (máximo); el mejor modo de fpack, el 56,5 %. Por archivo: mediana 63,7 %, de 15,0 a 99,7 %, mitad central entre 47 y 74 %. Muestra 3 con código congelado: 54,8 y 55,8 %.
+
+**Apilados y editados del autor con la 1.2.0** (`user_savings.py`, `results/user_float_v12.json`, float32, round trip comprobado con SHA-256): apilados 37,8, 35,8, 40,4 y 35,3 %; editados 44,4 y 46,4 %. Mejor modo sin pérdida de fpack: de 31,0 a 36,2 %. El nivel máximo no cambia nada en float32.
+
+**Ejemplo de una noche** (cámara de 11,7 MP, media de 11 tomas medidas por un número supuesto de tomas: 100 lights, 30 darks, 30 flats, 50 bias): 4,91 GB → 1,69 GB (-65,7 %); fpack, 2,09 GB. Archivos no públicos.

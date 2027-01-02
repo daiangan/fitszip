@@ -18,11 +18,11 @@
 \maketitle
 
 \begin{abstract}
-FITS images are usually archived with \code{fpack}, whose coders date from the 1970s to the 1990s. We present fitszip, a lossless compressor for whole FITS files with integer or floating-point images of any size and dimension. It undoes, exactly, the ways in which cameras and software waste bits (common factors with a few exceptions, codes that never occur, integers stored as floats, blank areas), separates Bayer mosaics detected from the data, predicts each pixel with a linear filter fitted to the image by an approximate $L_1$ criterion, and codes the residuals with context-dependent binary arithmetic coding. On \NFiles{} public files from many instruments it needs \FastAll\,\% less space than the best lossless \code{fpack} mode of each file, and \MaxAll\,\% less at its slower level. On the last sample, chosen before any measurement and run with frozen code, the figures are \FastFrozen\,\% and \MaxFrozen\,\%. On synthetic images of known entropy the slower level stays within 0.5 to 1.0\,\% of the limit. We also report an ablation, the ideas that failed, and the limits of the comparison. Code, format specification, a second decoder and all measurements are public.
+FITS images are usually archived with \code{fpack}, whose coders date from the 1970s to the 1990s. We present fitszip, a lossless compressor for whole FITS files with integer or floating-point images of any size and dimension. It undoes, exactly, the ways in which cameras and software waste bits (common factors with a few exceptions, codes that never occur, integers stored as floats, blank areas), separates Bayer mosaics detected from the data, predicts each pixel with a linear filter fitted to the image by an approximate $L_1$ criterion, and codes the residuals with context-dependent binary arithmetic coding. On \NFiles{} public files from many instruments it saves \SavedFast\,\% of the original space, and its output is \FastAll\,\% smaller than that of the best lossless \code{fpack} mode of each file; at its slower level the figures are \SavedMax\,\% and \MaxAll\,\%. On the last sample, chosen before any measurement and run with frozen code, the gains over \code{fpack} are \FastFrozen\,\% and \MaxFrozen\,\%. On synthetic images of known entropy the slower level stays within 0.5 to 1.0\,\% of the limit. We also report an ablation, the ideas that failed, and the limits of the comparison. Code, format specification, a second decoder and all measurements are public.
 \end{abstract}
 
 \section{Introduction}
-The FITS format \cite{pence2010fits} is the standard of astronomy, and most telescopes and astronomical cameras write it. A night of observation easily produces tens of gigabytes, most of which is noise. \code{fpack} \cite{fpack}, built on the tiled image convention \cite{tiled}, is the usual answer: it applies Rice \cite{rice}, Hcompress or GZIP to tiles of the image and keeps the result a valid FITS file.
+The FITS format \cite{pence2010fits} is the standard of astronomy, and most telescopes and astronomical cameras write it. A night of observation produces from a few to tens of gigabytes, most of which is noise. \code{fpack} \cite{fpack}, built on the tiled image convention \cite{tiled}, is the usual answer: it applies Rice \cite{rice}, Hcompress or GZIP to tiles of the image and keeps the result a valid FITS file.
 
 Noise limits what any lossless method can do. For Gaussian noise of standard deviation $\sigma$, \citet{pence2009noise} estimate $\log_2(\sigma\sqrt{12})$ incompressible bits per pixel, and find that Rice reaches 75 to 90\,\% of the ideal compression. The remaining part is what this work is about. We ask how much of it can be recovered for \emph{any} FITS image, whatever the camera, at a cost in time that is acceptable on an ordinary computer.
 
@@ -79,6 +79,34 @@ Every file stores a CRC-32 and the SHA-256 of the original. The program decompre
 Three samples of public files were used. Sample~1 has raw and processed images from 16-bit cameras, HST, JWST and SDSS among others. Sample~2 was collected to validate the version designed with sample~1, and exposed five losses on processed floating-point images, which guided the next version. Sample~3 was fixed before measuring any of its files, and measured with frozen code: seven cameras of Las Cumbres Observatory, SDO/AIA, Hinode, ALMA, e-MERLIN, Herschel, MUSE, STIS, IRDIS and Pan-STARRS among others, plus three cases from outside astronomy (optical and neutron tomography, fluorescence). A later change, made for speed, altered the size of some files; both figures are given. The download scripts are in the repository.
 
 The reference is \code{fpack} 1.7.0 with CFITSIO 4.8.0. For each file we take the smallest output among Rice, Hcompress and GZIP\_2, each with the default tiles and with the whole image as one tile, and GZIP\_1. Only outputs that restore the same image data bit by bit count, which excludes the lossy modes for floating point. This is harder to beat than the default of \code{fpack}, which is Rice by rows. Files in which no mode of \code{fpack} gave a bit-exact copy, for example because the bit pattern of NaN changes, are left out of the comparison; fitszip restored all of them exactly. fitszip sizes are those of the complete file.
+
+\subsection{Space saved}\label{sec:saved}
+\begin{table}[t]\centering\small
+\caption{Space saved against the uncompressed FITS file, by type of the first image of the file (final code, all samples). \code{fpack} is its best lossless mode for each file. Median and range are those of the files at the fast level.}\label{tab:savings}
+\begin{tabular}{lrrrrrrrr}\toprule
+Type & Files & Original & fitszip & \multicolumn{3}{c}{Saved in total (\%)} & \multicolumn{2}{c}{Saved per file (\%)}\\
+ & & (MB) & fast (MB) & \code{fpack} & fast & max & median & range\\\midrule
+\rows{savings}\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}\begin{axis}[width=0.85\textwidth,height=6.5cm,xlabel={File, sorted by space saved},ylabel={Space saved (\%)},xmin=0,xmax=102,ymin=0,ymax=100,grid=major,legend pos=south east,legend style={font=\footnotesize}]
+\addplot[only marks,mark=*,mark size=1.3pt] table {generated/plot_saved_fast.dat};
+\addplot[only marks,mark=o,mark size=1.3pt,gray] table {generated/plot_saved_fpack.dat};
+\legend{fitszip (fast),best \code{fpack} mode}\end{axis}\end{tikzpicture}
+\caption{Space saved in each of the \NFiles{} files against the uncompressed FITS file.}\label{fig:saved}\end{figure}
+
+The first question of anyone with a full disk is how much space compression gives back. Over the \NFiles{} files, fitszip saves \SavedFast\,\% of the original size at the fast level and \SavedMax\,\% at the slow one (Table~\ref{tab:savings}); at that rate, 1\,TB of FITS files would take about \TeraFast\,GB. In sample~3 with frozen code the savings are \SavedFrozenFast{} and \SavedFrozenMax\,\%. Most of this is not particular to fitszip: the best mode of \code{fpack} already saves \SavedFpack\,\%, and the next section measures the difference.
+
+The saving depends strongly on the file (Figure~\ref{fig:saved}). It goes from \SavedMin{} to \SavedMaxFile\,\%, and half of the files lie between \SavedQa{} and \SavedQb\,\%. The largest values belong to images with blank areas or few distinct values, and most of the smallest to floating-point images, whose low bits look random.
+
+\begin{table}[t]\centering\small
+\caption{Example of one night with a camera of 11.7 megapixels (16 bits, 23.4\,MB per frame). Sizes are the mean of the measured frames multiplied by an assumed number of frames.}\label{tab:night}
+\begin{tabular}{lrrrrrrr}\toprule
+Frames & Measured & Assumed & Original & \code{fpack} & fast & max & Saved, fast\\
+ & & & (GB) & (GB) & (GB) & (GB) & (\%)\\\midrule
+\rows{night}\bottomrule\end{tabular}\end{table}
+
+Table~\ref{tab:night} gives an example for an amateur astrophotographer, with frames of the author's own camera. A night of 210 frames goes from \NightOriginal{} to \NightFast\,GB, a saving of \NightSaved\,\%. Dark and bias frames shrink most because they hold little more than read noise, and flat frames least because their photon noise is high. Processed images in 32-bit floating point save less: \StackLo{} to \StackHi\,\% in \NStack{} stacked images and \FinalLo{} to \FinalHi\,\% in \NFinal{} edited ones. These files are not public, so others cannot reproduce this example, and they are not among the \NFiles{} files of the comparison.
 
 \subsection{Comparison with fpack}
 \begin{table}[t]\centering\small
@@ -170,7 +198,7 @@ These figures are ideal code lengths on parts of a few images, except the first,
 \end{itemize}
 
 \section{Conclusion}
-Most of a raw astronomical image is noise, and no lossless method will make it much smaller. What \code{fpack} leaves on the table is nevertheless worth having: on public files from many instruments, about a tenth of the space, at a few seconds per image. Part of it comes from better prediction and coding, which on synthetic noise get within 1\,\% of the limit, and part from noticing how cameras and programs waste bits, which matters in few files but a great deal in them. The clearest way forward is not better modelling of noise but a stronger method for processed images with exact repetitions, where general compressors still win.
+Most of a raw astronomical image is noise, and no lossless method will make it much smaller. What \code{fpack} leaves on the table is nevertheless worth having: on public files from many instruments, about a tenth of the space, at a few seconds per image. Against the uncompressed files, fitszip saves \SavedFast\,\% in total, although the figure changes greatly from one file to another. Part of it comes from better prediction and coding, which on synthetic noise get within 1\,\% of the limit, and part from noticing how cameras and programs waste bits, which matters in few files but a great deal in them. The clearest way forward is not better modelling of noise but a stronger method for processed images with exact repetitions, where general compressors still win.
 
 \section*{Availability}
 Source code, format specification, reference decoder, download scripts, raw results and the laboratory notebook, in Spanish, are at \url{https://github.com/daiangan/fitszip}. Ready-made programs for Windows, macOS and Linux can be downloaded there, and fitszip can also be used as a Rust library. The measurements are those of version 1.0.0, and later versions up to 1.2.0 use the same coder. Since version 1.2.0 the program is free for noncommercial use, under the PolyForm Noncommercial License 1.0.0; earlier versions and the reference decoder are under the MIT licence. This paper is under the Creative Commons Attribution 4.0 licence (CC BY 4.0).

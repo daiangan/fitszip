@@ -54,6 +54,25 @@ M.update(NFiles=len(a), FastAll=num(tot(a, "fast"), tot(a, B)), MaxAll=num(tot(a
     LossFrozenFast=sum(r["fast"] > B(r) for r in f3), LossFrozenMax=sum(r["max"] > B(r) for r in f3), LossFast=sum(r["fast"] > B(r) for r in a), LossMax=sum(r["max"] > B(r) for r in a),
     WorstFast=pc(max(r["fast"] / B(r) for r in a), 1), BestFast=pc(min(r["fast"] / B(r) for r in a), 1))
 rc = [r for r in a if "rice" in r["fpack"]]; M.update(NRice=len(rc), RiceDefault=num(tot(rc, "fast"), tot(rc, lambda r: r["fpack"]["rice"])))
+# space saved against the uncompressed file
+sv = lambda l, k: f"{100*(1-tot(l,k)/tot(l,'bytes')):.1f}"
+G = lambda l, k="fast": sorted(100 * (1 - r[k] / r["bytes"]) for r in l)
+def srow(name, l): g = G(l); return f"{name} & {len(l)} & {tot(l,'bytes')/1e6:.1f} & {tot(l,'fast')/1e6:.1f} & {sv(l,B)} & {sv(l,'fast')} & {sv(l,'max')} & {st.median(g):.1f} & {g[0]:.1f} to {g[-1]:.1f} \\\\\n"
+put("savings", "".join(srow(n, l) for n, k in T if (l := [r for r in A if bp(r) == k])) + "\\midrule\n" + srow("All", A))
+l = sorted(A, key=lambda r: r["fast"] / r["bytes"], reverse=True)
+for m, k in (("fast", lambda r: r["fast"]), ("fpack", B)): put(f"plot_saved_{m}", "".join(f"{i+1} {100*(1-k(r)/r['bytes']):.2f}\n" for i, r in enumerate(l)), ".dat")
+g = G(A); q = st.quantiles(g, n=4)
+M.update(SavedFast=sv(A, "fast"), SavedMax=sv(A, "max"), SavedFpack=sv(A, B), SavedMedian=f"{st.median(g):.1f}", SavedMin=f"{g[0]:.0f}", SavedMaxFile=f"{g[-1]:.1f}", SavedQa=f"{q[0]:.0f}", SavedQb=f"{q[2]:.0f}",
+    SavedFrozenFast=sv(f3, "fast"), SavedFrozenMax=sv(f3, "max"), TeraFast=f"{round(10*(100-float(sv(A,'fast'))), -1):.0f}")
+# one night of the author's camera (frames of 23.4 MB): mean size of the measured frames times a typical number of them
+U = [r for r in load("user16_v10.json") if r["bytes"] == 23397120]; night = ""; s = [0] * 4
+for n, k, c in (("Light", "light", 100), ("Dark", "dark", 30), ("Flat", "flat", 30), ("Bias", "bias", 50)):
+    l = [r for r in U if r["file"].startswith(k)]; z = [c * tot(l, x) / len(l) / 1e9 for x in ("bytes", B, "fast", "max")]; s = [a + b for a, b in zip(s, z)]
+    night += f"{n} & {len(l)} & {c} & " + " & ".join(f"{x:.2f}" for x in z) + f" & {100*(1-z[2]/z[0]):.1f} \\\\\n"
+put("night", night + f"\\midrule\nTotal & {len(U)} & 210 & " + " & ".join(f"{x:.2f}" for x in s) + f" & {100*(1-s[2]/s[0]):.1f} \\\\\n")
+M.update(NightOriginal=f"{s[0]:.1f}", NightFast=f"{s[2]:.1f}", NightSaved=f"{100*(1-s[2]/s[0]):.0f}")
+X = load("user_float_v12.json")
+for n, k in (("Stack", "stack"), ("Final", "final")): g = G([r for r in X if r["file"].startswith(k)]); M[f"N{n}"] = len(g); M[n + "Lo"] = f"{g[0]:.0f}"; M[n + "Hi"] = f"{g[-1]:.0f}"
 v = []
 for l in open(os.path.join(RES, "speed_v10.txt")):
     m = re.match(r"(.{28}) +([\d.]+) MB +([\d.]+)% +comp +([\d.]+)s.*decomp +([\d.]+)s", l)
@@ -61,6 +80,6 @@ for l in open(os.path.join(RES, "speed_v10.txt")):
 put("speed", "".join(v))
 put("numbers", "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in M.items()))
 if __name__ == "__main__":
-    for n in ("numbers", "samples", "types", "modes", "others", "ablation"):
+    for n in ("numbers", "savings", "night", "samples", "types", "modes", "others", "ablation"):
         p = os.path.join(OUT, n + ".tex"); print(f"--- {n}\n" + (open(p).read() if os.path.exists(p) else "missing"))
     for r in sorted(a, key=lambda r: -r["fast"] / B(r))[:14]: print(f"{r['id']:36s} {r['kind'][:20]:20s} {r['best']:7s} {100*(r['fast']/B(r)-1):+.1f} {100*(r['max']/B(r)-1):+.1f}")
