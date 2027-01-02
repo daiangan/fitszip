@@ -559,3 +559,23 @@ Mismos resultados de los 101 archivos públicos, comparados con el tamaño origi
 - **PLIO** (`fpack_plio.py`, `results/fpack_plio.json`): el único modo de fpack sin medir. Copia exacta en 54 de los 62 archivos de enteros; nunca es el mejor (como poco, un 37 % más que el mejor de los otros). Las cifras no cambian.
 - **Fuera de la comparación:** 15 de 116 archivos: 13 sin copia exacta con ningún modo de fpack, `chiron` (solo tablas) y `fluorescence` (no es un FITS válido). La ablación usa 102 porque incluye `chiron`.
 - Bibliografía comprobada en Crossref y arXiv: corregidas las páginas de Pence 2010 (1065-1076) y el año de la convención de mosaicos (2012), y completados tres registros.
+
+## 32. ¿Merece la pena admitir XISF? (2027-01-02)
+Estudio previo, sin cambios en fitszip (`xisf_bench.py`; la procedencia de los archivos está en el script). Píxeles de cinco archivos XISF públicos, pasados a FITS con las mismas muestras, frente a los códecs de XISF tras separar los bytes (lz4hc 9, zlib 6, zstd 3; zstd 19 solo en imágenes de menos de 30 MB). Round trip comprobado en todos. Ahorro frente a los píxeles sin comprimir:
+
+| Imagen | Tipo | MB | lz4hc | zlib | zstd 3 | zstd 19 | fitszip | máximo | rápido frente al mejor códec |
+|---|---|---|---|---|---|---|---|---|---|
+| nina (toma, N.I.N.A.) | u16 | 93,6 | 49,4 % | 64,0 % | 63,7 % | | 70,6 % | 71,1 % | -18,4 % |
+| rustafits (toma, N.I.N.A.) | u16 | 51,9 | 44,5 % | 53,5 % | 52,5 % | | 62,4 % | 63,2 % | -19,1 % |
+| master_corrected (apilado, PixInsight) | f32 | 24,9 | 23,7 % | 30,2 % | 29,5 % | 30,7 % | 34,0 % | 34,0 % | -4,9 % |
+| master_drizzle (apilado, PixInsight) | f32 | 10,7 | 30,8 % | 35,1 % | 34,6 % | 35,7 % | 37,8 % | 37,8 % | -3,1 % |
+| color1024 (casi vacía) | u16 | 6,3 | 99,5 % | 99,7 % | 99,9 % | 99,9 % | 99,7 % | 99,8 % | pierde: 3,7 veces mayor |
+
+**Archivos intermedios, simulados** (no se encontraron reales; recortes, f32): calibrada mono -0,7 %; calibrada y alineada con Lanczos-3 -1,6 %; con flat artificial e interpolación bilineal del color -8,1 %; lo mismo y alineada -8,9 %. Sin aplicar el flat sale -41,3 %, pero no es realista: quedan pocos valores distintos.
+
+- Tiempos (rustafits, otra prueba a la vez, orientativos): fitszip 4,0 a 4,9 s / 1,6 s; zlib 1,9 a 2,4 / 0,2 s; zstd 3 0,1 a 0,2 / 0,1 s.
+- La cabecera de los apilados de PixInsight es XML de 1,3 MB (5 a 6 % del archivo) y deflate la deja en 0,1 MB.
+- 4 de los 5 archivos venían sin comprimir; rustafits, con lz4hc+sh.
+- **Dificultades:** devolver byte a byte un XISF ya comprimido exige repetir su compresión exacta, con la misma biblioteca y nivel; el formato 1.0 necesitaría un tipo de contenido nuevo, que las versiones actuales no abrirían. PixInsight abre sus XISF comprimidos sin pasos previos; un `.fzip` solo compensa para archivar.
+
+**Decisión:** pendiente para después de publicar el paper. Alcance propuesto: XISF sin comprimir; los ya comprimidos, tal cual. Antes hay que medir más archivos reales, sobre todo intermedios.
