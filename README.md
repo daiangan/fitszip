@@ -148,6 +148,24 @@ Most of a raw frame is noise, and noise cannot be compressed. That limit is clos
 
 `cargo test --release` covers every data type, damaged and hostile input, and files written by earlier releases. `python tests/golden/check_reference.py` runs the second decoder. `cargo test --release --features gui --bin fitszip-gui` tests what the window does with files.
 
+## Paper and citation
+
+The method, the measurements and the ideas that did not work are described in [the paper](https://doi.org/10.5281/zenodo.25897436), a preprint published on Zenodo. To cite fitszip:
+
+> Gan, D. (2027). *fitszip: lossless compression of FITS images from any camera* (Version 1). Zenodo. https://doi.org/10.5281/zenodo.25897436
+
+```bibtex
+@misc{gan2027fitszip,
+  author    = {Gan, Daian},
+  title     = {fitszip: lossless compression of {FITS} images from any camera},
+  year      = {2027},
+  publisher = {Zenodo},
+  version   = {1},
+  doi       = {10.5281/zenodo.25897436},
+  url       = {https://doi.org/10.5281/zenodo.25897436}
+}
+```
+
 ## Software that uses fitszip
 
 - [Astro Archive](https://daiangan.github.io/astro-archive/en/) (Windows) packs finished folders into checked archives to free disk space, and can compress the FITS files inside with fitszip. By the same author, and used with the author's permission.
