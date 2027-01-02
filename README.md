@@ -148,6 +148,10 @@ Most of a raw frame is noise, and noise cannot be compressed. That limit is clos
 
 `cargo test --release` covers every data type, damaged and hostile input, and files written by earlier releases. `python tests/golden/check_reference.py` runs the second decoder. `cargo test --release --features gui --bin fitszip-gui` tests what the window does with files.
 
+## Software that uses fitszip
+
+- [Astro Archive](https://daiangan.github.io/astro-archive/en/) (Windows) packs finished folders into checked archives to free disk space, and can compress the FITS files inside with fitszip. By the same author, and used with the author's permission.
+
 ## Licence
 
 fitszip is free for noncommercial use: personal use, research, teaching, and use by charities, public research organizations and governments, among others. The terms are those of the [PolyForm Noncommercial License 1.0.0](LICENSE), which is what counts; this is only a summary.
