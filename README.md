@@ -159,6 +159,5 @@ fitszip is free for noncommercial use: personal use, research, teaching, and use
 - **Commercial use**, such as including fitszip in a product that is sold, needs a separate permission. Write to the author, whose address is on the first page of [the paper](paper/fitszip.pdf).
 - **The reference decoder**, [docs/reference_decoder.py](docs/reference_decoder.py), is under the MIT licence, so anyone, companies included, can always recover their files.
 - **The paper**, in `paper/`, is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Versions 1.0.0 and 1.1.0 were released under the MIT licence, and remain so.
 
 The downloads include the licences of the libraries they contain, in `THIRD_PARTY_LICENSES.txt`.
